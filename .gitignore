@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Data & artifacts (regenerable via `make data`)
+backend/data/raw/
+backend/data/processed/
+backend/artifacts/
+backend/mlruns/
+backend/mlflow.db
+backend/catboost_info/
+
+# Node
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Env
+.env
+.env.local

@@ -1,0 +1,91 @@
+{
+  "datasets": {
+    "raw_results": {
+      "path": "data/raw/results.csv",
+      "sha256": "50f17eb331a3d8367184f3314cf41616782f842ebb39e42191260b414b56bc78",
+      "bytes": 3724399,
+      "rows": null,
+      "columns": null,
+      "stage": "raw",
+      "created_at": "2026-06-11T08:15:46.964486+00:00"
+    },
+    "matches_clean": {
+      "path": "data/processed/matches_clean.parquet",
+      "sha256": "cdc7f8657043a07f47d218d433a9646a61cb1686f73fc649c550181fa25bc7a5",
+      "bytes": 573556,
+      "rows": 48809,
+      "columns": [
+        "date",
+        "home_team",
+        "away_team",
+        "home_score",
+        "away_score",
+        "tournament",
+        "city",
+        "country",
+        "neutral",
+        "importance_cat",
+        "outcome"
+      ],
+      "stage": "clean",
+      "created_at": "2026-06-11T08:15:47.065309+00:00"
+    },
+    "features": {
+      "path": "data/processed/features.parquet",
+      "sha256": "67a491db147739a8c0c025567f743eaca0cd46f4e612e3a221b639584ab397b2",
+      "bytes": 1821783,
+      "rows": 29208,
+      "columns": [
+        "elo_home",
+        "elo_away",
+        "elo_diff",
+        "elo_expected_home",
+        "form_pts5_home",
+        "form_pts5_away",
+        "form_gf5_home",
+        "form_gf5_away",
+        "form_ga5_home",
+        "form_ga5_away",
+        "goal_diff10_home",
+        "goal_diff10_away",
+        "win_rate10_home",
+        "win_rate10_away",
+        "days_since_home",
+        "days_since_away",
+        "log_matches_home",
+        "log_matches_away",
+        "h2h_home_win_rate",
+        "h2h_draw_rate",
+        "h2h_matches",
+        "importance",
+        "is_home_advantage",
+        "date",
+        "home_team",
+        "away_team",
+        "home_score",
+        "away_score",
+        "tournament",
+        "importance_cat",
+        "neutral",
+        "outcome"
+      ],
+      "stage": "features",
+      "created_at": "2026-06-11T08:15:48.099057+00:00"
+    },
+    "rankings": {
+      "path": "data/processed/rankings.parquet",
+      "sha256": "19c8255bffdcb6bb3e8ee96cb65ebeb5ecc8b098f8b0fadba3c4dbb846c19eed",
+      "bytes": 13102,
+      "rows": 336,
+      "columns": [
+        "team",
+        "elo",
+        "matches",
+        "last_match",
+        "form_pts5"
+      ],
+      "stage": "features",
+      "created_at": "2026-06-11T08:15:48.186191+00:00"
+    }
+  }
+}
