@@ -204,6 +204,16 @@ class FeatureBuilder:
         return pd.DataFrame(rows).sort_values("elo", ascending=False).reset_index(drop=True)
 
 
+def replay_builder(matches: pd.DataFrame) -> FeatureBuilder:
+    """Fold a match table into a fresh builder (no feature emission)."""
+    builder = FeatureBuilder()
+    for m in matches.itertuples(index=False):
+        builder.update(
+            m.home_team, m.away_team, m.home_score, m.away_score, m.date, m.importance_cat, m.neutral
+        )
+    return builder
+
+
 def build_features(matches: pd.DataFrame) -> tuple[pd.DataFrame, FeatureBuilder]:
     """Replay all matches; emit feature rows for the modeling window.
 
