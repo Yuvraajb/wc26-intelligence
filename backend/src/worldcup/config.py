@@ -2,13 +2,14 @@
 
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 BACKEND_DIR = Path(__file__).resolve().parents[2]
-DATA_DIR = BACKEND_DIR / "data"
+DATA_DIR = Path(os.environ.get("WORLDCUP_DATA", BACKEND_DIR / "data"))
 RAW_DIR = DATA_DIR / "raw"
 PROCESSED_DIR = DATA_DIR / "processed"
-ARTIFACTS_DIR = BACKEND_DIR / "artifacts"
+ARTIFACTS_DIR = Path(os.environ.get("WORLDCUP_ARTIFACTS", BACKEND_DIR / "artifacts"))
 CONFIGS_DIR = BACKEND_DIR / "configs"
 MANIFEST_PATH = DATA_DIR / "manifest.json"
 

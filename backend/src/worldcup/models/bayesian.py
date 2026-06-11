@@ -63,8 +63,8 @@ class BayesianPoissonModel:
         self,
         matches: pd.DataFrame,
         as_of: pd.Timestamp | None = None,
-        warm_start: "BayesianPoissonModel | None" = None,
-    ) -> "BayesianPoissonModel":
+        warm_start: BayesianPoissonModel | None = None,
+    ) -> BayesianPoissonModel:
         as_of = as_of or matches["date"].max()
         self.as_of = as_of
         window = matches[
@@ -257,7 +257,7 @@ class BayesianPoissonModel:
             "expected_goals": list(self.expected_goals(home, away, neutral)),
         }
 
-    def sample_posterior(self, seed: int = 0) -> "BayesianPoissonModel":
+    def sample_posterior(self, seed: int = 0) -> BayesianPoissonModel:
         """A copy of the model with parameters drawn from the Laplace posterior."""
         rng = np.random.default_rng(seed)
         clone = BayesianPoissonModel(self.prior_sigma, self.half_life_years, self.window_years)

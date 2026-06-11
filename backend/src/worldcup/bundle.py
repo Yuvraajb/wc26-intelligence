@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import logging
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import numpy as np
 import pandas as pd
@@ -39,7 +39,7 @@ class ProductionBundle:
     graph: TeamGraph
     ensemble: StackingEnsemble
     test_metrics: dict
-    trained_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
+    trained_at: str = field(default_factory=lambda: datetime.now(UTC).isoformat())
 
     # ----------------------------------------------------------------- helpers
 

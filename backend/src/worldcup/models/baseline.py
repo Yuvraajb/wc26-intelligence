@@ -21,7 +21,7 @@ class EloBaseline:
     def __init__(self) -> None:
         self.model = LogisticRegression(max_iter=1000)
 
-    def fit(self, X: pd.DataFrame, y: np.ndarray) -> "EloBaseline":
+    def fit(self, X: pd.DataFrame, y: np.ndarray) -> EloBaseline:
         self.model.fit(X[["elo_expected_home"]], y)
         return self
 

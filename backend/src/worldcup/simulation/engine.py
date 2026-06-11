@@ -17,7 +17,7 @@ from __future__ import annotations
 
 import logging
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import numpy as np
 import pandas as pd
@@ -103,7 +103,7 @@ class TournamentSimulator:
     def _make_group_fixtures(self) -> list[tuple[int, int]]:
         """72 group fixtures as ordered (i, j) team indices, host listed first."""
         fixtures = []
-        for g, names in self.cfg["groups"].items():
+        for names in self.cfg["groups"].values():
             idx = [self.index[t] for t in names]
             for a in range(4):
                 for b in range(a + 1, 4):
@@ -203,7 +203,6 @@ class TournamentSimulator:
         winners: dict[int, np.ndarray] = {}
         losers: dict[int, np.ndarray] = {}
         reach = {stage: np.zeros(n_teams) for stage in STAGES}
-        sims = np.arange(n_sims)
 
         def resolve(slot: str) -> np.ndarray:
             if slot.startswith("W"):
@@ -292,7 +291,7 @@ class TournamentSimulator:
             for i, j in self.group_fixtures
         ]
         return {
-            "generated_at": datetime.now(timezone.utc).isoformat(),
+            "generated_at": datetime.now(UTC).isoformat(),
             "tournament": self.cfg["name"],
             "n_sims": n_sims,
             "teams": teams_out,

@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import hashlib
 import json
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 import pandas as pd
@@ -41,7 +41,7 @@ def record(name: str, path: Path, stage: str, df: pd.DataFrame | None = None) ->
         "rows": int(len(df)) if df is not None else None,
         "columns": list(df.columns) if df is not None else None,
         "stage": stage,
-        "created_at": datetime.now(timezone.utc).isoformat(),
+        "created_at": datetime.now(UTC).isoformat(),
     }
     manifest["datasets"][name] = entry
     config.MANIFEST_PATH.parent.mkdir(parents=True, exist_ok=True)

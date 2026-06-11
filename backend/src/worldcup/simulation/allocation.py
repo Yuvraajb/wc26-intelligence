@@ -9,7 +9,7 @@ memoized on the qualified-group combination (at most C(12,8)=495 entries).
 
 from __future__ import annotations
 
-from functools import lru_cache
+from functools import cache
 
 # slot id -> groups whose third-placed team may fill it (official template)
 THIRD_SLOTS: dict[int, str] = {
@@ -24,7 +24,7 @@ THIRD_SLOTS: dict[int, str] = {
 }
 
 
-@lru_cache(maxsize=None)
+@cache
 def allocate_thirds(qualified: tuple[str, ...]) -> dict[int, str] | None:
     """Map slot match-number -> group letter, or None if infeasible.
 

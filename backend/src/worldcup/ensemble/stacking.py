@@ -17,7 +17,6 @@ from __future__ import annotations
 import logging
 
 import numpy as np
-import pandas as pd
 from sklearn.linear_model import LogisticRegression
 
 log = logging.getLogger(__name__)
@@ -36,7 +35,7 @@ class StackingEnsemble:
     def __init__(self) -> None:
         self.meta = LogisticRegression(C=1.0, max_iter=3000)
 
-    def fit(self, probas: dict[str, np.ndarray], elo_expected: np.ndarray, y: np.ndarray) -> "StackingEnsemble":
+    def fit(self, probas: dict[str, np.ndarray], elo_expected: np.ndarray, y: np.ndarray) -> StackingEnsemble:
         X = stack_features(probas, elo_expected)
         self.meta.fit(X, y)
         log.info("meta-model fitted on %d rows, %d stacked features", *X.shape)
