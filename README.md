@@ -1,11 +1,20 @@
 # WC26 Intelligence — World Cup Prediction Platform
 
-An end-to-end machine learning platform that predicts international football matches and
-simulates the 2026 FIFA World Cup, built around three complementary modeling families —
-gradient boosting, Bayesian inference, and graph neural networks — combined by a stacking
-meta-learner and propagated through a vectorized Monte Carlo tournament engine.
+A hobby project: an end-to-end machine learning platform that predicts international
+football matches and simulates the 2026 FIFA World Cup, built around three complementary
+modeling families — gradient boosting, Bayesian inference, and graph neural networks —
+combined by a stacking meta-learner and propagated through a vectorized Monte Carlo
+tournament engine.
 
-![CI](https://github.com/your-org/fifa/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Yuvraajb/wc26-intelligence/actions/workflows/ci.yml/badge.svg)
+
+> **It called it.** Trained only on matches through 2026-06-10, before the tournament
+> kicked off, the simulation's single most likely final — out of every possible pairing
+> across 20,000 Monte Carlo draws — was **Spain vs. Argentina (9.6% of draws)**, with
+> **Spain as the top champion pick at 25.4%**. That's exactly the final that was played,
+> and exactly who won it. See [Headline results](#headline-results) for the full
+> probability breakdown — the model never claimed certainty, just correctly rated it the
+> best bet in a 48-team field.
 
 ## Headline results
 
@@ -92,6 +101,9 @@ make api
 # frontend (http://localhost:3000)
 cd frontend && npm install && NEXT_PUBLIC_API_URL=http://localhost:8000 npm run dev
 
+# iOS companion app (needs the API running for live data)
+open ios/WC26Intelligence.xcodeproj
+
 # tests + lint
 make test && make lint
 
@@ -138,6 +150,7 @@ backend/
   tests/         37 unit tests + 9 API integration tests
   configs/       worldcup_2026.json (official draw + bracket)
 frontend/        Next.js app (7 dashboards)
+ios/             SwiftUI companion app (WC26Intelligence), same API contract
 infra/           prometheus + grafana provisioning
 docker-compose.yml · Makefile · .github/workflows/ci.yml
 ```

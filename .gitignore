@@ -21,6 +21,11 @@ frontend/.next/
 frontend/out/
 frontend/.vercel
 
+# Xcode
+ios/DerivedData/
+*.xcuserdata/
+*.xcuserstate
+
 # OS / editor
 .DS_Store
 .idea/
@@ -30,3 +35,6 @@ frontend/.vercel
 .env
 .env.local
 .gstack/
+
+# graphify (local knowledge-graph tool output)
+graphify-out/

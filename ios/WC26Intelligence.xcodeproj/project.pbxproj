@@ -1,0 +1,408 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BF0000000000000000000001 /* WC26IntelligenceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000001 /* WC26IntelligenceApp.swift */; };
+		BF0000000000000000000002 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000002 /* Models.swift */; };
+		BF0000000000000000000003 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000003 /* APIClient.swift */; };
+		BF0000000000000000000004 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000004 /* Components.swift */; };
+		BF0000000000000000000005 /* OverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000005 /* OverviewView.swift */; };
+		BF0000000000000000000006 /* SimulatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000006 /* SimulatorView.swift */; };
+		BF0000000000000000000007 /* PredictView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000007 /* PredictView.swift */; };
+		BF0000000000000000000008 /* ModelsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000008 /* ModelsView.swift */; };
+		BF0000000000000000000009 /* NetworkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000009 /* NetworkView.swift */; };
+		BF000000000000000000000A /* EmbeddingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000000A /* EmbeddingsView.swift */; };
+		BF000000000000000000000B /* BayesianView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000000B /* BayesianView.swift */; };
+		BF0000000000000000000011 /* metrics.json in Resources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000011 /* metrics.json */; };
+		BF0000000000000000000012 /* shap_summary.json in Resources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000012 /* shap_summary.json */; };
+		BF0000000000000000000013 /* embeddings.json in Resources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000013 /* embeddings.json */; };
+		BF0000000000000000000014 /* calibration.json in Resources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000014 /* calibration.json */; };
+		BF0000000000000000000015 /* influence.json in Resources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000015 /* influence.json */; };
+		BF0000000000000000000016 /* teams.json in Resources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000016 /* teams.json */; };
+		BF0000000000000000000017 /* simulation_latest.json in Resources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000017 /* simulation_latest.json */; };
+		BF0000000000000000000018 /* graph.json in Resources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000018 /* graph.json */; };
+		BF0000000000000000000019 /* bayesian_updates.json in Resources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000019 /* bayesian_updates.json */; };
+		BF000000000000000000001A /* bayesian_posteriors.json in Resources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000001A /* bayesian_posteriors.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FR0000000000000000000001 /* WC26IntelligenceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WC26IntelligenceApp.swift; sourceTree = "<group>"; };
+		FR0000000000000000000002 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		FR0000000000000000000003 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		FR0000000000000000000004 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		FR0000000000000000000005 /* OverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewView.swift; sourceTree = "<group>"; };
+		FR0000000000000000000006 /* SimulatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatorView.swift; sourceTree = "<group>"; };
+		FR0000000000000000000007 /* PredictView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PredictView.swift; sourceTree = "<group>"; };
+		FR0000000000000000000008 /* ModelsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelsView.swift; sourceTree = "<group>"; };
+		FR0000000000000000000009 /* NetworkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkView.swift; sourceTree = "<group>"; };
+		FR000000000000000000000A /* EmbeddingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmbeddingsView.swift; sourceTree = "<group>"; };
+		FR000000000000000000000B /* BayesianView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BayesianView.swift; sourceTree = "<group>"; };
+		FR000000000000000000000C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FR0000000000000000000011 /* metrics.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = metrics.json; sourceTree = "<group>"; };
+		FR0000000000000000000012 /* shap_summary.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = shap_summary.json; sourceTree = "<group>"; };
+		FR0000000000000000000013 /* embeddings.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = embeddings.json; sourceTree = "<group>"; };
+		FR0000000000000000000014 /* calibration.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = calibration.json; sourceTree = "<group>"; };
+		FR0000000000000000000015 /* influence.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = influence.json; sourceTree = "<group>"; };
+		FR0000000000000000000016 /* teams.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = teams.json; sourceTree = "<group>"; };
+		FR0000000000000000000017 /* simulation_latest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = simulation_latest.json; sourceTree = "<group>"; };
+		FR0000000000000000000018 /* graph.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = graph.json; sourceTree = "<group>"; };
+		FR0000000000000000000019 /* bayesian_updates.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = bayesian_updates.json; sourceTree = "<group>"; };
+		FR000000000000000000001A /* bayesian_posteriors.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = bayesian_posteriors.json; sourceTree = "<group>"; };
+		FR00000000000000000000FE /* WC26Intelligence.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WC26Intelligence.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		PH0000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GR0000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				GR0000000000000000000002 /* WC26Intelligence */,
+				GR0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000002 /* WC26Intelligence */ = {
+			isa = PBXGroup;
+			children = (
+				FR0000000000000000000001 /* WC26IntelligenceApp.swift */,
+				FR0000000000000000000002 /* Models.swift */,
+				FR0000000000000000000003 /* APIClient.swift */,
+				FR0000000000000000000004 /* Components.swift */,
+				FR0000000000000000000005 /* OverviewView.swift */,
+				FR0000000000000000000006 /* SimulatorView.swift */,
+				FR0000000000000000000007 /* PredictView.swift */,
+				FR0000000000000000000008 /* ModelsView.swift */,
+				FR0000000000000000000009 /* NetworkView.swift */,
+				FR000000000000000000000A /* EmbeddingsView.swift */,
+				FR000000000000000000000B /* BayesianView.swift */,
+				FR000000000000000000000C /* Info.plist */,
+				GR0000000000000000000004 /* Resources */,
+			);
+			path = WC26Intelligence;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FR00000000000000000000FE /* WC26Intelligence.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000004 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FR0000000000000000000011 /* metrics.json */,
+				FR0000000000000000000012 /* shap_summary.json */,
+				FR0000000000000000000013 /* embeddings.json */,
+				FR0000000000000000000014 /* calibration.json */,
+				FR0000000000000000000015 /* influence.json */,
+				FR0000000000000000000016 /* teams.json */,
+				FR0000000000000000000017 /* simulation_latest.json */,
+				FR0000000000000000000018 /* graph.json */,
+				FR0000000000000000000019 /* bayesian_updates.json */,
+				FR000000000000000000001A /* bayesian_posteriors.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TG0000000000000000000001 /* WC26Intelligence */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL0000000000000000000002 /* Build configuration list for PBXNativeTarget "WC26Intelligence" */;
+			buildPhases = (
+				PH0000000000000000000001 /* Sources */,
+				PH0000000000000000000003 /* Frameworks */,
+				PH0000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WC26Intelligence;
+			productName = WC26Intelligence;
+			productReference = FR00000000000000000000FE /* WC26Intelligence.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PJ0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					TG0000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = CL0000000000000000000001 /* Build configuration list for PBXProject "WC26Intelligence" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GR0000000000000000000001;
+			productRefGroup = GR0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TG0000000000000000000001 /* WC26Intelligence */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		PH0000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF0000000000000000000011 /* metrics.json in Resources */,
+				BF0000000000000000000012 /* shap_summary.json in Resources */,
+				BF0000000000000000000013 /* embeddings.json in Resources */,
+				BF0000000000000000000014 /* calibration.json in Resources */,
+				BF0000000000000000000015 /* influence.json in Resources */,
+				BF0000000000000000000016 /* teams.json in Resources */,
+				BF0000000000000000000017 /* simulation_latest.json in Resources */,
+				BF0000000000000000000018 /* graph.json in Resources */,
+				BF0000000000000000000019 /* bayesian_updates.json in Resources */,
+				BF000000000000000000001A /* bayesian_posteriors.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		PH0000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF0000000000000000000001 /* WC26IntelligenceApp.swift in Sources */,
+				BF0000000000000000000002 /* Models.swift in Sources */,
+				BF0000000000000000000003 /* APIClient.swift in Sources */,
+				BF0000000000000000000004 /* Components.swift in Sources */,
+				BF0000000000000000000005 /* OverviewView.swift in Sources */,
+				BF0000000000000000000006 /* SimulatorView.swift in Sources */,
+				BF0000000000000000000007 /* PredictView.swift in Sources */,
+				BF0000000000000000000008 /* ModelsView.swift in Sources */,
+				BF0000000000000000000009 /* NetworkView.swift in Sources */,
+				BF000000000000000000000A /* EmbeddingsView.swift in Sources */,
+				BF000000000000000000000B /* BayesianView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BC0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BC0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WC26Intelligence/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codex.wc26intelligence;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BC0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WC26Intelligence/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codex.wc26intelligence;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CL0000000000000000000001 /* Build configuration list for PBXProject "WC26Intelligence" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000001 /* Debug */,
+				BC0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CL0000000000000000000002 /* Build configuration list for PBXNativeTarget "WC26Intelligence" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000003 /* Debug */,
+				BC0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PJ0000000000000000000001 /* Project object */;
+}

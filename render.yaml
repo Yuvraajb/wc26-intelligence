@@ -2,7 +2,7 @@ services:
   - type: web
     name: wc26-api
     runtime: docker
-    repo: https://github.com/your-org/fifa
+    repo: https://github.com/Yuvraajb/wc26-intelligence
     rootDir: backend
     dockerfilePath: ./Dockerfile
     plan: starter

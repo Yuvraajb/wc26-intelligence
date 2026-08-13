@@ -1,0 +1,8462 @@
+{
+  "Abkhazia": [
+    {
+      "team": "Tibet",
+      "attention": 0.10802740603685379
+    },
+    {
+      "team": "Chagos Islands",
+      "attention": 0.08890948444604874
+    },
+    {
+      "team": "United Koreans in Japan",
+      "attention": 0.08150957524776459
+    },
+    {
+      "team": "S\u00e1pmi",
+      "attention": 0.07626286894083023
+    },
+    {
+      "team": "Western Armenia",
+      "attention": 0.07566191256046295
+    },
+    {
+      "team": "Sz\u00e9kely Land",
+      "attention": 0.07503849267959595
+    },
+    {
+      "team": "South Ossetia",
+      "attention": 0.07349276542663574
+    },
+    {
+      "team": "Tamil Eelam",
+      "attention": 0.07287314534187317
+    }
+  ],
+  "Afghanistan": [
+    {
+      "team": "Bhutan",
+      "attention": 0.07174351066350937
+    },
+    {
+      "team": "Laos",
+      "attention": 0.06002435088157654
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.05552900582551956
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.05477787181735039
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.042825646698474884
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.04149580001831055
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.041427530348300934
+    },
+    {
+      "team": "Pakistan",
+      "attention": 0.04012856259942055
+    }
+  ],
+  "Albania": [
+    {
+      "team": "San Marino",
+      "attention": 0.06044858694076538
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.04786376655101776
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.037643514573574066
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.0363750085234642
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.029419343918561935
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.027507690712809563
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.026132112368941307
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.023649267852306366
+    }
+  ],
+  "Alderney": [
+    {
+      "team": "Falkland Islands",
+      "attention": 0.15674403309822083
+    },
+    {
+      "team": "Hitra",
+      "attention": 0.099741630256176
+    },
+    {
+      "team": "Western Isles",
+      "attention": 0.09285609424114227
+    },
+    {
+      "team": "Orkney",
+      "attention": 0.08732433617115021
+    },
+    {
+      "team": "Felvid\u00e9k",
+      "attention": 0.08608648926019669
+    },
+    {
+      "team": "Menorca",
+      "attention": 0.07880671322345734
+    },
+    {
+      "team": "Panjab",
+      "attention": 0.07823853194713593
+    },
+    {
+      "team": "Isle of Man",
+      "attention": 0.06264934688806534
+    }
+  ],
+  "Algeria": [
+    {
+      "team": "Seychelles",
+      "attention": 0.0204707570374012
+    },
+    {
+      "team": "Djibouti",
+      "attention": 0.019486550241708755
+    },
+    {
+      "team": "Somalia",
+      "attention": 0.019105425104498863
+    },
+    {
+      "team": "Lebanon",
+      "attention": 0.018436744809150696
+    },
+    {
+      "team": "Germany",
+      "attention": 0.018270475789904594
+    },
+    {
+      "team": "Ethiopia",
+      "attention": 0.01794615387916565
+    },
+    {
+      "team": "Kenya",
+      "attention": 0.017885597422719002
+    },
+    {
+      "team": "Malawi",
+      "attention": 0.01776270754635334
+    }
+  ],
+  "American Samoa": [
+    {
+      "team": "Northern Mariana Islands",
+      "attention": 0.10895301401615143
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.10141091048717499
+    },
+    {
+      "team": "Guam",
+      "attention": 0.09875774383544922
+    },
+    {
+      "team": "Tonga",
+      "attention": 0.09240668267011642
+    },
+    {
+      "team": "Cook Islands",
+      "attention": 0.08751475811004639
+    },
+    {
+      "team": "Tuvalu",
+      "attention": 0.0795402005314827
+    },
+    {
+      "team": "Samoa",
+      "attention": 0.07025977224111557
+    },
+    {
+      "team": "Solomon Islands",
+      "attention": 0.06561729311943054
+    }
+  ],
+  "Andorra": [
+    {
+      "team": "San Marino",
+      "attention": 0.06926992535591125
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.05372459813952446
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.04044139385223389
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.033554911613464355
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.031179064884781837
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.029510941356420517
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.02912919595837593
+    },
+    {
+      "team": "Grenada",
+      "attention": 0.026317302137613297
+    }
+  ],
+  "Angola": [
+    {
+      "team": "Seychelles",
+      "attention": 0.06139858812093735
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.038608402013778687
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.036235857754945755
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.033095963299274445
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.0303909070789814
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.029498308897018433
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.028650440275669098
+    },
+    {
+      "team": "Botswana",
+      "attention": 0.027876120060682297
+    }
+  ],
+  "Anguilla": [
+    {
+      "team": "Bahamas",
+      "attention": 0.07008400559425354
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.05948963016271591
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.05922622233629227
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.051618583500385284
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.051340252161026
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.04646357148885727
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.04614700376987457
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.045169562101364136
+    }
+  ],
+  "Antigua and Barbuda": [
+    {
+      "team": "Bahamas",
+      "attention": 0.07506369799375534
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.0624089241027832
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.053293243050575256
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.04895792901515961
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.04783694073557854
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.04657980054616928
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.042641639709472656
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.03745598345994949
+    }
+  ],
+  "Argentina": [
+    {
+      "team": "Singapore",
+      "attention": 0.02705216594040394
+    },
+    {
+      "team": "Hong Kong",
+      "attention": 0.02412567473948002
+    },
+    {
+      "team": "Indonesia",
+      "attention": 0.023448124527931213
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.022809254005551338
+    },
+    {
+      "team": "Germany",
+      "attention": 0.022345170378684998
+    },
+    {
+      "team": "Puerto Rico",
+      "attention": 0.021839657798409462
+    },
+    {
+      "team": "El Salvador",
+      "attention": 0.02153497375547886
+    },
+    {
+      "team": "Italy",
+      "attention": 0.020795561373233795
+    }
+  ],
+  "Armenia": [
+    {
+      "team": "Liechtenstein",
+      "attention": 0.06342799216508865
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.04735391587018967
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.03861212730407715
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.03581637889146805
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.03434894606471062
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.0331355482339859
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.02737041935324669
+    },
+    {
+      "team": "Malta",
+      "attention": 0.026293722912669182
+    }
+  ],
+  "Aruba": [
+    {
+      "team": "Macau",
+      "attention": 0.08878548443317413
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.06309718638658524
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.05615392327308655
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.05443330109119415
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.05419117957353592
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.04867538809776306
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.04867039993405342
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.04272554814815521
+    }
+  ],
+  "Australia": [
+    {
+      "team": "Taiwan",
+      "attention": 0.027018103748559952
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.02536332979798317
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.024327309802174568
+    },
+    {
+      "team": "Vietnam",
+      "attention": 0.023706337437033653
+    },
+    {
+      "team": "Thailand",
+      "attention": 0.02361910790205002
+    },
+    {
+      "team": "India",
+      "attention": 0.02306250110268593
+    },
+    {
+      "team": "Tajikistan",
+      "attention": 0.0222903024405241
+    },
+    {
+      "team": "Indonesia",
+      "attention": 0.02177443914115429
+    }
+  ],
+  "Austria": [
+    {
+      "team": "San Marino",
+      "attention": 0.02487536519765854
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.024366475641727448
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.02226032316684723
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.021883083507418633
+    },
+    {
+      "team": "Germany",
+      "attention": 0.02168196812272072
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.02158513478934765
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.021451937034726143
+    },
+    {
+      "team": "Malta",
+      "attention": 0.021184276789426804
+    }
+  ],
+  "Azerbaijan": [
+    {
+      "team": "San Marino",
+      "attention": 0.0595821887254715
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.05194404721260071
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.03641436994075775
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.028515804558992386
+    },
+    {
+      "team": "Saint Lucia",
+      "attention": 0.02839028462767601
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.026484742760658264
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.024713000282645226
+    },
+    {
+      "team": "Kyrgyzstan",
+      "attention": 0.02298002690076828
+    }
+  ],
+  "Bahamas": [
+    {
+      "team": "Anguilla",
+      "attention": 0.07151567935943604
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.06604739278554916
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.0657835602760315
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.05848310887813568
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.05747268721461296
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.05741294473409653
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.052147168666124344
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.05186641216278076
+    }
+  ],
+  "Bahrain": [
+    {
+      "team": "Djibouti",
+      "attention": 0.042271438986063004
+    },
+    {
+      "team": "Somalia",
+      "attention": 0.038299426436424255
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.03335461765527725
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.030870046466588974
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.03085116669535637
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.028304554522037506
+    },
+    {
+      "team": "India",
+      "attention": 0.02796398103237152
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.025678886100649834
+    }
+  ],
+  "Bangladesh": [
+    {
+      "team": "Bhutan",
+      "attention": 0.06109563261270523
+    },
+    {
+      "team": "San Marino",
+      "attention": 0.05451503023505211
+    },
+    {
+      "team": "Laos",
+      "attention": 0.051596350967884064
+    },
+    {
+      "team": "Seychelles",
+      "attention": 0.049152616411447525
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.047632016241550446
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.04724273085594177
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.038539331406354904
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.037626396864652634
+    }
+  ],
+  "Barawa": [
+    {
+      "team": "Chagos Islands",
+      "attention": 0.20072698593139648
+    },
+    {
+      "team": "Western Armenia",
+      "attention": 0.1398385465145111
+    },
+    {
+      "team": "Panjab",
+      "attention": 0.12809452414512634
+    },
+    {
+      "team": "Ellan Vannin",
+      "attention": 0.12802931666374207
+    },
+    {
+      "team": "Tamil Eelam",
+      "attention": 0.11437797546386719
+    },
+    {
+      "team": "Northern Cyprus",
+      "attention": 0.11246602237224579
+    }
+  ],
+  "Barbados": [
+    {
+      "team": "Bahamas",
+      "attention": 0.06180542707443237
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.05762364715337753
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.052036888897418976
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.0451316200196743
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.044664427638053894
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.04465735703706741
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.03852224722504616
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.035304196178913116
+    }
+  ],
+  "Belarus": [
+    {
+      "team": "San Marino",
+      "attention": 0.04230320453643799
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.02669667825102806
+    },
+    {
+      "team": "India",
+      "attention": 0.024996483698487282
+    },
+    {
+      "team": "Thailand",
+      "attention": 0.023100318387150764
+    },
+    {
+      "team": "Tajikistan",
+      "attention": 0.021607523784041405
+    },
+    {
+      "team": "Germany",
+      "attention": 0.02081160433590412
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.02056906372308731
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.02047066017985344
+    }
+  ],
+  "Belgium": [
+    {
+      "team": "San Marino",
+      "attention": 0.024349475279450417
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.021780241280794144
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.020023217424750328
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.0198996439576149
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.019415531307458878
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.019079148769378662
+    },
+    {
+      "team": "Germany",
+      "attention": 0.01899360865354538
+    },
+    {
+      "team": "Austria",
+      "attention": 0.018488768488168716
+    }
+  ],
+  "Belize": [
+    {
+      "team": "Bahamas",
+      "attention": 0.07868298143148422
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.07266920804977417
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.06567275524139404
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.05603557825088501
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.050120122730731964
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.04450597986578941
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.036429837346076965
+    },
+    {
+      "team": "Saint Martin",
+      "attention": 0.03509807959198952
+    }
+  ],
+  "Benin": [
+    {
+      "team": "South Sudan",
+      "attention": 0.04471031203866005
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.03778618574142456
+    },
+    {
+      "team": "Congo",
+      "attention": 0.03590065985918045
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.03336512669920921
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.03260447084903717
+    },
+    {
+      "team": "Botswana",
+      "attention": 0.031143981963396072
+    },
+    {
+      "team": "Zimbabwe",
+      "attention": 0.029705841094255447
+    },
+    {
+      "team": "Malawi",
+      "attention": 0.029627889394760132
+    }
+  ],
+  "Bermuda": [
+    {
+      "team": "Bahamas",
+      "attention": 0.06983603537082672
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.06064819544553757
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.049882128834724426
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.04952200502157211
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.04409286752343178
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.04211696982383728
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.03841877728700638
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.034400131553411484
+    }
+  ],
+  "Bhutan": [
+    {
+      "team": "Macau",
+      "attention": 0.08243215829133987
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.06172497570514679
+    },
+    {
+      "team": "Laos",
+      "attention": 0.0614902637898922
+    },
+    {
+      "team": "Guam",
+      "attention": 0.05856882780790329
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.057089000940322876
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.04818645864725113
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.046095896512269974
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.045551806688308716
+    }
+  ],
+  "Bolivia": [
+    {
+      "team": "Andorra",
+      "attention": 0.05612162500619888
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.046574775129556656
+    },
+    {
+      "team": "Nicaragua",
+      "attention": 0.03279295936226845
+    },
+    {
+      "team": "El Salvador",
+      "attention": 0.0321764200925827
+    },
+    {
+      "team": "Trinidad and Tobago",
+      "attention": 0.029590625315904617
+    },
+    {
+      "team": "Japan",
+      "attention": 0.029045002534985542
+    },
+    {
+      "team": "South Korea",
+      "attention": 0.028385445475578308
+    },
+    {
+      "team": "Chile",
+      "attention": 0.028233351185917854
+    }
+  ],
+  "Bonaire": [
+    {
+      "team": "Bahamas",
+      "attention": 0.0940866470336914
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.08688367903232574
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.08015932142734528
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.07978613674640656
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.0628410205245018
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.06272321939468384
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.05626540631055832
+    },
+    {
+      "team": "Saint Martin",
+      "attention": 0.04607660323381424
+    }
+  ],
+  "Bosnia and Herzegovina": [
+    {
+      "team": "San Marino",
+      "attention": 0.059656962752342224
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.046421825885772705
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.03611191734671593
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.03467762470245361
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.021204650402069092
+    },
+    {
+      "team": "Armenia",
+      "attention": 0.02075321041047573
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.020475713536143303
+    },
+    {
+      "team": "Malta",
+      "attention": 0.020406346768140793
+    }
+  ],
+  "Botswana": [
+    {
+      "team": "Seychelles",
+      "attention": 0.06827936321496964
+    },
+    {
+      "team": "Somalia",
+      "attention": 0.060538992285728455
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.04339049756526947
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.04161835461854935
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.03822150453925133
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.033904433250427246
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.032548870891332626
+    },
+    {
+      "team": "Comoros",
+      "attention": 0.03185328468680382
+    }
+  ],
+  "Brazil": [
+    {
+      "team": "Germany",
+      "attention": 0.026740998029708862
+    },
+    {
+      "team": "El Salvador",
+      "attention": 0.026417680084705353
+    },
+    {
+      "team": "Austria",
+      "attention": 0.026183072477579117
+    },
+    {
+      "team": "Guinea",
+      "attention": 0.025153417140245438
+    },
+    {
+      "team": "Japan",
+      "attention": 0.024817492812871933
+    },
+    {
+      "team": "Cameroon",
+      "attention": 0.024696197360754013
+    },
+    {
+      "team": "Belgium",
+      "attention": 0.0246230810880661
+    },
+    {
+      "team": "Chile",
+      "attention": 0.024485908448696136
+    }
+  ],
+  "British Virgin Islands": [
+    {
+      "team": "Bahamas",
+      "attention": 0.07420699298381805
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.06987740099430084
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.06324058026075363
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.0630486011505127
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.05555931478738785
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.05498823523521423
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.05475543439388275
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.04798484593629837
+    }
+  ],
+  "Brunei": [
+    {
+      "team": "Macau",
+      "attention": 0.07774024456739426
+    },
+    {
+      "team": "Bhutan",
+      "attention": 0.06741474568843842
+    },
+    {
+      "team": "Timor-Leste",
+      "attention": 0.0659669041633606
+    },
+    {
+      "team": "Laos",
+      "attention": 0.057547926902770996
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.054044947028160095
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.05323360860347748
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.04442480579018593
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.043004538863897324
+    }
+  ],
+  "Bulgaria": [
+    {
+      "team": "Gibraltar",
+      "attention": 0.032784007489681244
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.026003846898674965
+    },
+    {
+      "team": "Solomon Islands",
+      "attention": 0.024871544912457466
+    },
+    {
+      "team": "Indonesia",
+      "attention": 0.023760691285133362
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.023676125332713127
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.023226063698530197
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.022485753521323204
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.022443093359470367
+    }
+  ],
+  "Burkina Faso": [
+    {
+      "team": "Djibouti",
+      "attention": 0.04359833151102066
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.02856959030032158
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.02703317627310753
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.024764027446508408
+    },
+    {
+      "team": "Congo",
+      "attention": 0.023859765380620956
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.022164519876241684
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.021520569920539856
+    },
+    {
+      "team": "Kenya",
+      "attention": 0.021498242393136024
+    }
+  ],
+  "Burundi": [
+    {
+      "team": "Seychelles",
+      "attention": 0.06691436469554901
+    },
+    {
+      "team": "Djibouti",
+      "attention": 0.06530982255935669
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.04385989159345627
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.0421280711889267
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.03942383453249931
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.0373634397983551
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.034465692937374115
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.03160453960299492
+    }
+  ],
+  "Cambodia": [
+    {
+      "team": "Macau",
+      "attention": 0.05969873070716858
+    },
+    {
+      "team": "Bhutan",
+      "attention": 0.051203951239585876
+    },
+    {
+      "team": "Timor-Leste",
+      "attention": 0.04955996572971344
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.04393502324819565
+    },
+    {
+      "team": "Laos",
+      "attention": 0.043631065636873245
+    },
+    {
+      "team": "Guam",
+      "attention": 0.04106394946575165
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.04021851345896721
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.03977764770388603
+    }
+  ],
+  "Cameroon": [
+    {
+      "team": "Thailand",
+      "attention": 0.02138322778046131
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.019897518679499626
+    },
+    {
+      "team": "Indonesia",
+      "attention": 0.019654426723718643
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.0191786028444767
+    },
+    {
+      "team": "Germany",
+      "attention": 0.01914064772427082
+    },
+    {
+      "team": "Ethiopia",
+      "attention": 0.018994953483343124
+    },
+    {
+      "team": "Kenya",
+      "attention": 0.01891171745955944
+    },
+    {
+      "team": "Malawi",
+      "attention": 0.018802527338266373
+    }
+  ],
+  "Canada": [
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.0335397943854332
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.02849045768380165
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.025610778480768204
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.024013929069042206
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.021699752658605576
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.02124078758060932
+    },
+    {
+      "team": "Cuba",
+      "attention": 0.02055939845740795
+    },
+    {
+      "team": "Belize",
+      "attention": 0.019363220781087875
+    }
+  ],
+  "Cape Verde": [
+    {
+      "team": "San Marino",
+      "attention": 0.04737376421689987
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.037644173949956894
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.031482141464948654
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.029737088829278946
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.02666514180600643
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.025064487010240555
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.025037813931703568
+    },
+    {
+      "team": "Guyana",
+      "attention": 0.02263701520860195
+    }
+  ],
+  "Cayman Islands": [
+    {
+      "team": "Bahamas",
+      "attention": 0.07674750685691833
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.0706237405538559
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.06466218829154968
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.05703854560852051
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.05169586092233658
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.05055597424507141
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.04675174504518509
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.04521596059203148
+    }
+  ],
+  "Central African Republic": [
+    {
+      "team": "Bhutan",
+      "attention": 0.10508501529693604
+    },
+    {
+      "team": "Chad",
+      "attention": 0.061430372297763824
+    },
+    {
+      "team": "Burundi",
+      "attention": 0.03941112756729126
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.03869126737117767
+    },
+    {
+      "team": "Comoros",
+      "attention": 0.038350362330675125
+    },
+    {
+      "team": "Lesotho",
+      "attention": 0.03629102557897568
+    },
+    {
+      "team": "Mauritania",
+      "attention": 0.03525150567293167
+    },
+    {
+      "team": "Rwanda",
+      "attention": 0.03348563238978386
+    }
+  ],
+  "Chad": [
+    {
+      "team": "Mauritius",
+      "attention": 0.07847660779953003
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.0644126757979393
+    },
+    {
+      "team": "Comoros",
+      "attention": 0.05802588909864426
+    },
+    {
+      "team": "Namibia",
+      "attention": 0.05691349878907204
+    },
+    {
+      "team": "Liberia",
+      "attention": 0.050410233438014984
+    },
+    {
+      "team": "Sudan",
+      "attention": 0.04960595816373825
+    },
+    {
+      "team": "Zambia",
+      "attention": 0.047918107360601425
+    },
+    {
+      "team": "Mozambique",
+      "attention": 0.0469018891453743
+    }
+  ],
+  "Chagos Islands": [
+    {
+      "team": "Barawa",
+      "attention": 0.16821369528770447
+    },
+    {
+      "team": "Raetia",
+      "attention": 0.16519765555858612
+    },
+    {
+      "team": "Western Armenia",
+      "attention": 0.13439644873142242
+    },
+    {
+      "team": "Panjab",
+      "attention": 0.1236608698964119
+    },
+    {
+      "team": "Abkhazia",
+      "attention": 0.11096485704183578
+    },
+    {
+      "team": "Tamil Eelam",
+      "attention": 0.10690850019454956
+    }
+  ],
+  "Chile": [
+    {
+      "team": "Cuba",
+      "attention": 0.024504736065864563
+    },
+    {
+      "team": "Germany",
+      "attention": 0.023777775466442108
+    },
+    {
+      "team": "El Salvador",
+      "attention": 0.022991079837083817
+    },
+    {
+      "team": "Japan",
+      "attention": 0.0219649039208889
+    },
+    {
+      "team": "Guinea",
+      "attention": 0.02190614491701126
+    },
+    {
+      "team": "Cameroon",
+      "attention": 0.02165408805012703
+    },
+    {
+      "team": "Romania",
+      "attention": 0.021633002907037735
+    },
+    {
+      "team": "Poland",
+      "attention": 0.021600518375635147
+    }
+  ],
+  "China": [
+    {
+      "team": "Bhutan",
+      "attention": 0.05829629674553871
+    },
+    {
+      "team": "Guam",
+      "attention": 0.04514805227518082
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.043696630746126175
+    },
+    {
+      "team": "India",
+      "attention": 0.029596133157610893
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.02781745046377182
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.02574041858315468
+    },
+    {
+      "team": "Philippines",
+      "attention": 0.025507742539048195
+    },
+    {
+      "team": "Singapore",
+      "attention": 0.024072473868727684
+    }
+  ],
+  "Colombia": [
+    {
+      "team": "Germany",
+      "attention": 0.027612052857875824
+    },
+    {
+      "team": "Kuwait",
+      "attention": 0.02716789022088051
+    },
+    {
+      "team": "China",
+      "attention": 0.027019701898097992
+    },
+    {
+      "team": "Bahrain",
+      "attention": 0.02632926031947136
+    },
+    {
+      "team": "Ivory Coast",
+      "attention": 0.026069577783346176
+    },
+    {
+      "team": "Japan",
+      "attention": 0.025546984747052193
+    },
+    {
+      "team": "Cameroon",
+      "attention": 0.02527565136551857
+    },
+    {
+      "team": "Romania",
+      "attention": 0.02526671625673771
+    }
+  ],
+  "Comoros": [
+    {
+      "team": "Seychelles",
+      "attention": 0.05204837769269943
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.050959572196006775
+    },
+    {
+      "team": "Chad",
+      "attention": 0.039179615676403046
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.03273002803325653
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.03177354484796524
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.026885880157351494
+    },
+    {
+      "team": "Yemen",
+      "attention": 0.026202352717518806
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.025817720219492912
+    }
+  ],
+  "Congo": [
+    {
+      "team": "South Sudan",
+      "attention": 0.05213373899459839
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.047877632081508636
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.04371116682887077
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.038440387696027756
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.036211252212524414
+    },
+    {
+      "team": "Namibia",
+      "attention": 0.03531520813703537
+    },
+    {
+      "team": "Mauritania",
+      "attention": 0.03290148079395294
+    },
+    {
+      "team": "Ethiopia",
+      "attention": 0.031099271029233932
+    }
+  ],
+  "Cook Islands": [
+    {
+      "team": "American Samoa",
+      "attention": 0.2163345217704773
+    },
+    {
+      "team": "Tonga",
+      "attention": 0.15616627037525177
+    },
+    {
+      "team": "Samoa",
+      "attention": 0.11498405784368515
+    },
+    {
+      "team": "Solomon Islands",
+      "attention": 0.10669215023517609
+    },
+    {
+      "team": "Papua New Guinea",
+      "attention": 0.09169214963912964
+    },
+    {
+      "team": "Tahiti",
+      "attention": 0.08581635355949402
+    },
+    {
+      "team": "New Caledonia",
+      "attention": 0.08037794381380081
+    }
+  ],
+  "Costa Rica": [
+    {
+      "team": "Bahamas",
+      "attention": 0.07283002138137817
+    },
+    {
+      "team": "Belize",
+      "attention": 0.028986195102334023
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.026948556303977966
+    },
+    {
+      "team": "Bermuda",
+      "attention": 0.024397430941462517
+    },
+    {
+      "team": "Dominican Republic",
+      "attention": 0.02430754527449608
+    },
+    {
+      "team": "Grenada",
+      "attention": 0.02364162914454937
+    },
+    {
+      "team": "French Guiana",
+      "attention": 0.023094862699508667
+    },
+    {
+      "team": "Martinique",
+      "attention": 0.022530697286128998
+    }
+  ],
+  "Croatia": [
+    {
+      "team": "San Marino",
+      "attention": 0.0236605703830719
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.019474493339657784
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.018924636766314507
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.018665308132767677
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.018584497272968292
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.01846134103834629
+    },
+    {
+      "team": "Malta",
+      "attention": 0.018350062891840935
+    },
+    {
+      "team": "Austria",
+      "attention": 0.01807386800646782
+    }
+  ],
+  "Cuba": [
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.06479713320732117
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.05532281845808029
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.054867878556251526
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.05081911012530327
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.048700012266635895
+    },
+    {
+      "team": "Saint Lucia",
+      "attention": 0.036469317972660065
+    },
+    {
+      "team": "Belize",
+      "attention": 0.03532027453184128
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.03488283231854439
+    }
+  ],
+  "Cura\u00e7ao": [
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.049710728228092194
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.04212956503033638
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.04131864011287689
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.03845060616731644
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.036984965205192566
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.031100837513804436
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.02875487320125103
+    },
+    {
+      "team": "Saint Lucia",
+      "attention": 0.02754589542746544
+    }
+  ],
+  "Cyprus": [
+    {
+      "team": "San Marino",
+      "attention": 0.06869155168533325
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.05398186296224594
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.04233415797352791
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.04074547439813614
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.03257441148161888
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.030581951141357422
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.029353149235248566
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.02664194628596306
+    }
+  ],
+  "Czech Republic": [
+    {
+      "team": "San Marino",
+      "attention": 0.03287271782755852
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.02161896973848343
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.020220275968313217
+    },
+    {
+      "team": "Germany",
+      "attention": 0.02014048583805561
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.01996367797255516
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.019797801971435547
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.019757091999053955
+    },
+    {
+      "team": "Malta",
+      "attention": 0.019552726298570633
+    }
+  ],
+  "DR Congo": [
+    {
+      "team": "South Sudan",
+      "attention": 0.025097794830799103
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.023871734738349915
+    },
+    {
+      "team": "Ethiopia",
+      "attention": 0.02269039675593376
+    },
+    {
+      "team": "Kenya",
+      "attention": 0.022654222324490547
+    },
+    {
+      "team": "Zimbabwe",
+      "attention": 0.022130697965621948
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.02184285968542099
+    },
+    {
+      "team": "Uganda",
+      "attention": 0.021620362997055054
+    },
+    {
+      "team": "Congo",
+      "attention": 0.021611670032143593
+    }
+  ],
+  "Denmark": [
+    {
+      "team": "San Marino",
+      "attention": 0.03638288006186485
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.029737789183855057
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.022926483303308487
+    },
+    {
+      "team": "Germany",
+      "attention": 0.02059372328221798
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.02038789726793766
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.020137153565883636
+    },
+    {
+      "team": "Austria",
+      "attention": 0.01993480883538723
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.019473588094115257
+    }
+  ],
+  "Djibouti": [
+    {
+      "team": "Somalia",
+      "attention": 0.07606454938650131
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.05789624899625778
+    },
+    {
+      "team": "Pakistan",
+      "attention": 0.0570187121629715
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.05572584643959999
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.05436377227306366
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.05027202144265175
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.04508325830101967
+    },
+    {
+      "team": "Burundi",
+      "attention": 0.043805450201034546
+    }
+  ],
+  "Dominica": [
+    {
+      "team": "Bahamas",
+      "attention": 0.08095300197601318
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.0753234252333641
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.06794241070747375
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.05925660580396652
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.05430423840880394
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.05234965682029724
+    },
+    {
+      "team": "Saint Lucia",
+      "attention": 0.040541790425777435
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.03849019855260849
+    }
+  ],
+  "Dominican Republic": [
+    {
+      "team": "Anguilla",
+      "attention": 0.05659632757306099
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.050673190504312515
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.043531887233257294
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.04328908026218414
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.043287962675094604
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.040356989949941635
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.03860337287187576
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.03684879466891289
+    }
+  ],
+  "Ecuador": [
+    {
+      "team": "El Salvador",
+      "attention": 0.031542811542749405
+    },
+    {
+      "team": "Italy",
+      "attention": 0.030428314581513405
+    },
+    {
+      "team": "Jamaica",
+      "attention": 0.030153421685099602
+    },
+    {
+      "team": "Japan",
+      "attention": 0.030148040503263474
+    },
+    {
+      "team": "Chile",
+      "attention": 0.029523009434342384
+    },
+    {
+      "team": "Oman",
+      "attention": 0.02946469560265541
+    },
+    {
+      "team": "Trinidad and Tobago",
+      "attention": 0.02942962944507599
+    },
+    {
+      "team": "Argentina",
+      "attention": 0.02913731150329113
+    }
+  ],
+  "Egypt": [
+    {
+      "team": "Djibouti",
+      "attention": 0.027828723192214966
+    },
+    {
+      "team": "Chad",
+      "attention": 0.021303273737430573
+    },
+    {
+      "team": "Lebanon",
+      "attention": 0.019144628196954727
+    },
+    {
+      "team": "Ethiopia",
+      "attention": 0.018609341233968735
+    },
+    {
+      "team": "Kenya",
+      "attention": 0.018570788204669952
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.01849166676402092
+    },
+    {
+      "team": "Malawi",
+      "attention": 0.018412195146083832
+    },
+    {
+      "team": "Zimbabwe",
+      "attention": 0.018140804022550583
+    }
+  ],
+  "El Salvador": [
+    {
+      "team": "Anguilla",
+      "attention": 0.060396645218133926
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.05432729795575142
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.046050235629081726
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.04513326659798622
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.04047420620918274
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.034106433391571045
+    },
+    {
+      "team": "Saint Lucia",
+      "attention": 0.03019614890217781
+    },
+    {
+      "team": "Belize",
+      "attention": 0.029239557683467865
+    }
+  ],
+  "Ellan Vannin": [
+    {
+      "team": "Barawa",
+      "attention": 0.1507117748260498
+    },
+    {
+      "team": "Sz\u00e9kely Land",
+      "attention": 0.12975268065929413
+    },
+    {
+      "team": "Felvid\u00e9k",
+      "attention": 0.1255238801240921
+    },
+    {
+      "team": "Panjab",
+      "attention": 0.1226876899600029
+    },
+    {
+      "team": "Tamil Eelam",
+      "attention": 0.12007800489664078
+    },
+    {
+      "team": "K\u00e1rp\u00e1talja",
+      "attention": 0.11740778386592865
+    },
+    {
+      "team": "Padania",
+      "attention": 0.11497286707162857
+    }
+  ],
+  "England": [
+    {
+      "team": "San Marino",
+      "attention": 0.023631557822227478
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.021415404975414276
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.02089703641831875
+    },
+    {
+      "team": "Germany",
+      "attention": 0.020445112138986588
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.02037455514073372
+    },
+    {
+      "team": "Malta",
+      "attention": 0.020277634263038635
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.019940834492444992
+    },
+    {
+      "team": "Austria",
+      "attention": 0.019905265420675278
+    }
+  ],
+  "Equatorial Guinea": [
+    {
+      "team": "Djibouti",
+      "attention": 0.05069304257631302
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.039648402482271194
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.0364544577896595
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.03614604473114014
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.03392396494746208
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.03230493515729904
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.028811592608690262
+    },
+    {
+      "team": "Congo",
+      "attention": 0.027150118723511696
+    }
+  ],
+  "Estonia": [
+    {
+      "team": "San Marino",
+      "attention": 0.046719931066036224
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.03605546057224274
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.02909112349152565
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.02813221886754036
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.022404959425330162
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.02201910689473152
+    },
+    {
+      "team": "Thailand",
+      "attention": 0.021927330642938614
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.02121163345873356
+    }
+  ],
+  "Eswatini": [
+    {
+      "team": "Seychelles",
+      "attention": 0.06677781045436859
+    },
+    {
+      "team": "Djibouti",
+      "attention": 0.06580416113138199
+    },
+    {
+      "team": "Somalia",
+      "attention": 0.059235766530036926
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.042648833245038986
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.03816282004117966
+    },
+    {
+      "team": "Congo",
+      "attention": 0.036114778369665146
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.032439425587654114
+    },
+    {
+      "team": "Comoros",
+      "attention": 0.03199416399002075
+    }
+  ],
+  "Ethiopia": [
+    {
+      "team": "Seychelles",
+      "attention": 0.057465560734272
+    },
+    {
+      "team": "Djibouti",
+      "attention": 0.0554795116186142
+    },
+    {
+      "team": "Somalia",
+      "attention": 0.05088610202074051
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.04337600618600845
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.037260718643665314
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.0319669246673584
+    },
+    {
+      "team": "Guyana",
+      "attention": 0.03138573095202446
+    },
+    {
+      "team": "Congo",
+      "attention": 0.030916692689061165
+    }
+  ],
+  "Falkland Islands": [
+    {
+      "team": "Alderney",
+      "attention": 0.16951215267181396
+    },
+    {
+      "team": "Hitra",
+      "attention": 0.12693721055984497
+    },
+    {
+      "team": "Western Isles",
+      "attention": 0.11851981282234192
+    },
+    {
+      "team": "\u00c5land Islands",
+      "attention": 0.11681902408599854
+    },
+    {
+      "team": "Shetland",
+      "attention": 0.10878650099039078
+    },
+    {
+      "team": "Isle of Man",
+      "attention": 0.08308465778827667
+    },
+    {
+      "team": "Ynys M\u00f4n",
+      "attention": 0.08176824450492859
+    }
+  ],
+  "Faroe Islands": [
+    {
+      "team": "San Marino",
+      "attention": 0.04823657125234604
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.03945178538560867
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.03137853369116783
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.030631253495812416
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.028783800080418587
+    },
+    {
+      "team": "Austria",
+      "attention": 0.028333161026239395
+    },
+    {
+      "team": "Malta",
+      "attention": 0.02768559567630291
+    },
+    {
+      "team": "Hungary",
+      "attention": 0.02704153209924698
+    }
+  ],
+  "Felvid\u00e9k": [
+    {
+      "team": "Alderney",
+      "attention": 0.1966528445482254
+    },
+    {
+      "team": "Sz\u00e9kely Land",
+      "attention": 0.14231374859809875
+    },
+    {
+      "team": "South Ossetia",
+      "attention": 0.13910511136054993
+    },
+    {
+      "team": "Ellan Vannin",
+      "attention": 0.1306018829345703
+    },
+    {
+      "team": "K\u00e1rp\u00e1talja",
+      "attention": 0.12795107066631317
+    },
+    {
+      "team": "Padania",
+      "attention": 0.12547050416469574
+    }
+  ],
+  "Fiji": [
+    {
+      "team": "American Samoa",
+      "attention": 0.10851900279521942
+    },
+    {
+      "team": "Northern Mariana Islands",
+      "attention": 0.09227918088436127
+    },
+    {
+      "team": "Tonga",
+      "attention": 0.07451649010181427
+    },
+    {
+      "team": "Tuvalu",
+      "attention": 0.06164173781871796
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.054617032408714294
+    },
+    {
+      "team": "Samoa",
+      "attention": 0.05170633643865585
+    },
+    {
+      "team": "Solomon Islands",
+      "attention": 0.04738527536392212
+    },
+    {
+      "team": "Singapore",
+      "attention": 0.04493474215269089
+    }
+  ],
+  "Finland": [
+    {
+      "team": "San Marino",
+      "attention": 0.05848413333296776
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.04606354609131813
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.03593132644891739
+    },
+    {
+      "team": "Yemen",
+      "attention": 0.025100816041231155
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.02489592880010605
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.02289925143122673
+    },
+    {
+      "team": "Malta",
+      "attention": 0.021955475211143494
+    },
+    {
+      "team": "Germany",
+      "attention": 0.021941687911748886
+    }
+  ],
+  "France": [
+    {
+      "team": "Gibraltar",
+      "attention": 0.02082531340420246
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.02069673500955105
+    },
+    {
+      "team": "Germany",
+      "attention": 0.019662370905280113
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.019646447151899338
+    },
+    {
+      "team": "Austria",
+      "attention": 0.019160158932209015
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.018962033092975616
+    },
+    {
+      "team": "Finland",
+      "attention": 0.018723398447036743
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.0185740664601326
+    }
+  ],
+  "French Guiana": [
+    {
+      "team": "Anguilla",
+      "attention": 0.09905871748924255
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.06618832051753998
+    },
+    {
+      "team": "Belize",
+      "attention": 0.04772688075900078
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.04570932313799858
+    },
+    {
+      "team": "Sint Maarten",
+      "attention": 0.04280262067914009
+    },
+    {
+      "team": "Puerto Rico",
+      "attention": 0.04222222417593002
+    },
+    {
+      "team": "Dominican Republic",
+      "attention": 0.041846733540296555
+    },
+    {
+      "team": "Bermuda",
+      "attention": 0.04138052463531494
+    }
+  ],
+  "Fr\u00f8ya": [
+    {
+      "team": "Hitra",
+      "attention": 0.17404088377952576
+    },
+    {
+      "team": "Western Isles",
+      "attention": 0.16232141852378845
+    },
+    {
+      "team": "Orkney",
+      "attention": 0.15344899892807007
+    },
+    {
+      "team": "Greenland",
+      "attention": 0.14292429387569427
+    },
+    {
+      "team": "Isle of Man",
+      "attention": 0.11252298951148987
+    }
+  ],
+  "Gabon": [
+    {
+      "team": "Seychelles",
+      "attention": 0.06623899936676025
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.04229893162846565
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.03581919148564339
+    },
+    {
+      "team": "Congo",
+      "attention": 0.03436829149723053
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.032898910343647
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.031255416572093964
+    },
+    {
+      "team": "Burundi",
+      "attention": 0.03077019192278385
+    },
+    {
+      "team": "Botswana",
+      "attention": 0.029783649370074272
+    }
+  ],
+  "Gambia": [
+    {
+      "team": "Seychelles",
+      "attention": 0.05907903611660004
+    },
+    {
+      "team": "Djibouti",
+      "attention": 0.057260654866695404
+    },
+    {
+      "team": "Chad",
+      "attention": 0.04339970275759697
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.03787645697593689
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.03254663944244385
+    },
+    {
+      "team": "Congo",
+      "attention": 0.031420134007930756
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.029998354613780975
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.028488174080848694
+    }
+  ],
+  "Georgia": [
+    {
+      "team": "Mongolia",
+      "attention": 0.042833391577005386
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.03045446053147316
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.029441483318805695
+    },
+    {
+      "team": "Thailand",
+      "attention": 0.023927096277475357
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.02335459366440773
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.023141618818044662
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.022188255563378334
+    },
+    {
+      "team": "Germany",
+      "attention": 0.02154780551791191
+    }
+  ],
+  "Germany": [
+    {
+      "team": "San Marino",
+      "attention": 0.022829407826066017
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.022646835073828697
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.0208171047270298
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.020171426236629486
+    },
+    {
+      "team": "Austria",
+      "attention": 0.01919734850525856
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.01896907389163971
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.01882656291127205
+    },
+    {
+      "team": "Finland",
+      "attention": 0.01874195970594883
+    }
+  ],
+  "Ghana": [
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.03677733615040779
+    },
+    {
+      "team": "Chad",
+      "attention": 0.03588786721229553
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.030295412987470627
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.02612553909420967
+    },
+    {
+      "team": "Congo",
+      "attention": 0.024873413145542145
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.023875441402196884
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.022530287504196167
+    },
+    {
+      "team": "Namibia",
+      "attention": 0.020960550755262375
+    }
+  ],
+  "Gibraltar": [
+    {
+      "team": "San Marino",
+      "attention": 0.06315618008375168
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.04943016171455383
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.04785800725221634
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.04277614504098892
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.039491377770900726
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.031709834933280945
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.029535073786973953
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.027612105011940002
+    }
+  ],
+  "Greece": [
+    {
+      "team": "Liechtenstein",
+      "attention": 0.05053078383207321
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.037723176181316376
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.030121058225631714
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.02629132941365242
+    },
+    {
+      "team": "Armenia",
+      "attention": 0.022746674716472626
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.022473853081464767
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.022146902978420258
+    },
+    {
+      "team": "Malta",
+      "attention": 0.021660851314663887
+    }
+  ],
+  "Greenland": [
+    {
+      "team": "Fr\u00f8ya",
+      "attention": 0.18147337436676025
+    },
+    {
+      "team": "Western Isles",
+      "attention": 0.11314327269792557
+    },
+    {
+      "team": "\u00c5land Islands",
+      "attention": 0.11159757524728775
+    },
+    {
+      "team": "Orkney",
+      "attention": 0.10661621391773224
+    },
+    {
+      "team": "Turkmenistan",
+      "attention": 0.10300697386264801
+    },
+    {
+      "team": "Shetland",
+      "attention": 0.10288843512535095
+    },
+    {
+      "team": "Menorca",
+      "attention": 0.09647047519683838
+    },
+    {
+      "team": "Isle of Man",
+      "attention": 0.08596695959568024
+    }
+  ],
+  "Grenada": [
+    {
+      "team": "Bahamas",
+      "attention": 0.058924831449985504
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.055100034922361374
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.049695152789354324
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.04265201464295387
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.039370711892843246
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.03795792907476425
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.03611619025468826
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.035322122275829315
+    }
+  ],
+  "Guadeloupe": [
+    {
+      "team": "Bahamas",
+      "attention": 0.07804340869188309
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.06546825170516968
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.05665074661374092
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.05660434812307358
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.050718992948532104
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.04818384349346161
+    },
+    {
+      "team": "Guyana",
+      "attention": 0.04176364466547966
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.04139784723520279
+    }
+  ],
+  "Guam": [
+    {
+      "team": "Macau",
+      "attention": 0.08438728749752045
+    },
+    {
+      "team": "American Samoa",
+      "attention": 0.07870273292064667
+    },
+    {
+      "team": "Bhutan",
+      "attention": 0.07357610762119293
+    },
+    {
+      "team": "Northern Mariana Islands",
+      "attention": 0.0680663138628006
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.05922996997833252
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.05852610617876053
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.04920785129070282
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.0471063032746315
+    }
+  ],
+  "Guatemala": [
+    {
+      "team": "Anguilla",
+      "attention": 0.06702671945095062
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.05089817941188812
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.045505352318286896
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.04248623549938202
+    },
+    {
+      "team": "Belize",
+      "attention": 0.03170575574040413
+    },
+    {
+      "team": "Puerto Rico",
+      "attention": 0.02791493758559227
+    },
+    {
+      "team": "Bermuda",
+      "attention": 0.02729552611708641
+    },
+    {
+      "team": "Dominican Republic",
+      "attention": 0.027161136269569397
+    }
+  ],
+  "Guernsey": [
+    {
+      "team": "Alderney",
+      "attention": 0.12617197632789612
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.12154306471347809
+    },
+    {
+      "team": "Jersey",
+      "attention": 0.10186780989170074
+    },
+    {
+      "team": "Ynys M\u00f4n",
+      "attention": 0.09926421195268631
+    },
+    {
+      "team": "Western Isles",
+      "attention": 0.09201277047395706
+    },
+    {
+      "team": "\u00c5land Islands",
+      "attention": 0.09132926166057587
+    },
+    {
+      "team": "Isle of Man",
+      "attention": 0.09084352850914001
+    },
+    {
+      "team": "Shetland",
+      "attention": 0.09063640981912613
+    }
+  ],
+  "Guinea": [
+    {
+      "team": "Somalia",
+      "attention": 0.04602416604757309
+    },
+    {
+      "team": "Chad",
+      "attention": 0.0380716472864151
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.03067561239004135
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.027976106852293015
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.025648050010204315
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.024642731994390488
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.02417651191353798
+    },
+    {
+      "team": "Burundi",
+      "attention": 0.023888710886240005
+    }
+  ],
+  "Guinea-Bissau": [
+    {
+      "team": "Djibouti",
+      "attention": 0.07656230032444
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.059885174036026
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.04746977984905243
+    },
+    {
+      "team": "Congo",
+      "attention": 0.040973491966724396
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.03852440416812897
+    },
+    {
+      "team": "Burundi",
+      "attention": 0.03737006336450577
+    },
+    {
+      "team": "Botswana",
+      "attention": 0.03570197522640228
+    },
+    {
+      "team": "Namibia",
+      "attention": 0.0354483388364315
+    }
+  ],
+  "Guyana": [
+    {
+      "team": "Bahamas",
+      "attention": 0.03985587880015373
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.036726340651512146
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.035633549094200134
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.03521658852696419
+    },
+    {
+      "team": "Indonesia",
+      "attention": 0.03343433886766434
+    },
+    {
+      "team": "Saint Vincent and the Grenadines",
+      "attention": 0.03305560722947121
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.032842617481946945
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.032238446176052094
+    }
+  ],
+  "Haiti": [
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.044527649879455566
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.037804014980793
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.033616602420806885
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.02781987190246582
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.02640639618039131
+    },
+    {
+      "team": "Guyana",
+      "attention": 0.02554764226078987
+    },
+    {
+      "team": "Saint Lucia",
+      "attention": 0.025153860449790955
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.024098452180624008
+    }
+  ],
+  "Hitra": [
+    {
+      "team": "Falkland Islands",
+      "attention": 0.14719164371490479
+    },
+    {
+      "team": "Fr\u00f8ya",
+      "attention": 0.13980919122695923
+    },
+    {
+      "team": "Alderney",
+      "attention": 0.1290525197982788
+    },
+    {
+      "team": "Western Isles",
+      "attention": 0.09065511077642441
+    },
+    {
+      "team": "Orkney",
+      "attention": 0.08698403835296631
+    },
+    {
+      "team": "Shetland",
+      "attention": 0.0834561437368393
+    },
+    {
+      "team": "Jersey",
+      "attention": 0.07612093538045883
+    },
+    {
+      "team": "Ynys M\u00f4n",
+      "attention": 0.07522910833358765
+    }
+  ],
+  "Honduras": [
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.05642734095454216
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.05553416907787323
+    },
+    {
+      "team": "Belize",
+      "attention": 0.03402075916528702
+    },
+    {
+      "team": "Puerto Rico",
+      "attention": 0.029937956482172012
+    },
+    {
+      "team": "Grenada",
+      "attention": 0.02927318401634693
+    },
+    {
+      "team": "Bermuda",
+      "attention": 0.02904984913766384
+    },
+    {
+      "team": "Cuba",
+      "attention": 0.02857210487127304
+    },
+    {
+      "team": "French Guiana",
+      "attention": 0.02743070386350155
+    }
+  ],
+  "Hong Kong": [
+    {
+      "team": "Macau",
+      "attention": 0.05438502877950668
+    },
+    {
+      "team": "Bhutan",
+      "attention": 0.046585291624069214
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.03974701464176178
+    },
+    {
+      "team": "Laos",
+      "attention": 0.03941819816827774
+    },
+    {
+      "team": "Guam",
+      "attention": 0.03712764382362366
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.036334503442049026
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.03595952317118645
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.03406042605638504
+    }
+  ],
+  "Hungary": [
+    {
+      "team": "San Marino",
+      "attention": 0.038125403225421906
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.02474313974380493
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.022487899288535118
+    },
+    {
+      "team": "Germany",
+      "attention": 0.022360455244779587
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.022206097841262817
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.022030016407370567
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.021967027336359024
+    },
+    {
+      "team": "Austria",
+      "attention": 0.0216689296066761
+    }
+  ],
+  "Iceland": [
+    {
+      "team": "San Marino",
+      "attention": 0.0547134131193161
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.04225878417491913
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.032889991998672485
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.025128211826086044
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.023333372548222542
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.021826112642884254
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.019377999007701874
+    },
+    {
+      "team": "Armenia",
+      "attention": 0.019145449623465538
+    }
+  ],
+  "India": [
+    {
+      "team": "Macau",
+      "attention": 0.056732431054115295
+    },
+    {
+      "team": "Bhutan",
+      "attention": 0.04860754683613777
+    },
+    {
+      "team": "Laos",
+      "attention": 0.04081311076879501
+    },
+    {
+      "team": "Guam",
+      "attention": 0.03853116184473038
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.03734763339161873
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.030374543741345406
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.02959388494491577
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.02942831441760063
+    }
+  ],
+  "Indonesia": [
+    {
+      "team": "Timor-Leste",
+      "attention": 0.038997307419776917
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.03463180735707283
+    },
+    {
+      "team": "Laos",
+      "attention": 0.03439735993742943
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.031434379518032074
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.025415554642677307
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.024817194789648056
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.02424241602420807
+    },
+    {
+      "team": "Pakistan",
+      "attention": 0.024022718891501427
+    }
+  ],
+  "Iran": [
+    {
+      "team": "Guam",
+      "attention": 0.02616090327501297
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.021681047976017
+    },
+    {
+      "team": "Vietnam",
+      "attention": 0.02047477662563324
+    },
+    {
+      "team": "Yemen",
+      "attention": 0.019734879955649376
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.01941307820379734
+    },
+    {
+      "team": "Hong Kong",
+      "attention": 0.01905866339802742
+    },
+    {
+      "team": "Indonesia",
+      "attention": 0.018769992515444756
+    },
+    {
+      "team": "Lebanon",
+      "attention": 0.018595878034830093
+    }
+  ],
+  "Iraq": [
+    {
+      "team": "Taiwan",
+      "attention": 0.031485363841056824
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.030411265790462494
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.029505513608455658
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.028844598680734634
+    },
+    {
+      "team": "Philippines",
+      "attention": 0.028449760749936104
+    },
+    {
+      "team": "India",
+      "attention": 0.026968220248818398
+    },
+    {
+      "team": "Vietnam",
+      "attention": 0.025765979662537575
+    },
+    {
+      "team": "Thailand",
+      "attention": 0.025753486901521683
+    }
+  ],
+  "Isle of Man": [
+    {
+      "team": "Alderney",
+      "attention": 0.1000177338719368
+    },
+    {
+      "team": "Falkland Islands",
+      "attention": 0.09656915068626404
+    },
+    {
+      "team": "Fr\u00f8ya",
+      "attention": 0.09336671233177185
+    },
+    {
+      "team": "Jersey",
+      "attention": 0.08619144558906555
+    },
+    {
+      "team": "Ynys M\u00f4n",
+      "attention": 0.0834508016705513
+    },
+    {
+      "team": "Guernsey",
+      "attention": 0.08313190191984177
+    },
+    {
+      "team": "Hitra",
+      "attention": 0.0767841786146164
+    },
+    {
+      "team": "Orkney",
+      "attention": 0.0765574648976326
+    }
+  ],
+  "Israel": [
+    {
+      "team": "Liechtenstein",
+      "attention": 0.04244212806224823
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.033456142991781235
+    },
+    {
+      "team": "Germany",
+      "attention": 0.027410853654146194
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.027309546247124672
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.02699575200676918
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.02670728601515293
+    },
+    {
+      "team": "Austria",
+      "attention": 0.0264950692653656
+    },
+    {
+      "team": "Malta",
+      "attention": 0.026375841349363327
+    }
+  ],
+  "Italy": [
+    {
+      "team": "San Marino",
+      "attention": 0.028781909495592117
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.027887172996997833
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.024907898157835007
+    },
+    {
+      "team": "Germany",
+      "attention": 0.024459801614284515
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.024297818541526794
+    },
+    {
+      "team": "Malta",
+      "attention": 0.024152889847755432
+    },
+    {
+      "team": "Austria",
+      "attention": 0.02378632314503193
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.023737642914056778
+    }
+  ],
+  "Ivory Coast": [
+    {
+      "team": "Seychelles",
+      "attention": 0.01991269923746586
+    },
+    {
+      "team": "Ethiopia",
+      "attention": 0.019150439649820328
+    },
+    {
+      "team": "Kenya",
+      "attention": 0.019080931320786476
+    },
+    {
+      "team": "Malawi",
+      "attention": 0.018953850492835045
+    },
+    {
+      "team": "Zimbabwe",
+      "attention": 0.018680144101381302
+    },
+    {
+      "team": "Uganda",
+      "attention": 0.018218418583273888
+    },
+    {
+      "team": "Togo",
+      "attention": 0.018154116347432137
+    },
+    {
+      "team": "Hungary",
+      "attention": 0.017959699034690857
+    }
+  ],
+  "Jamaica": [
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.03795924782752991
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.037615515291690826
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.03713657706975937
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.03489736095070839
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.03334881365299225
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.03172101825475693
+    },
+    {
+      "team": "India",
+      "attention": 0.02870364487171173
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.02611658349633217
+    }
+  ],
+  "Japan": [
+    {
+      "team": "Singapore",
+      "attention": 0.01942938007414341
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.01910385675728321
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.018968544900417328
+    },
+    {
+      "team": "Vietnam",
+      "attention": 0.018388792872428894
+    },
+    {
+      "team": "Thailand",
+      "attention": 0.018334299325942993
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.017773639410734177
+    },
+    {
+      "team": "Hong Kong",
+      "attention": 0.0172775536775589
+    },
+    {
+      "team": "Tajikistan",
+      "attention": 0.017276860773563385
+    }
+  ],
+  "Jersey": [
+    {
+      "team": "Alderney",
+      "attention": 0.10743439197540283
+    },
+    {
+      "team": "Ynys M\u00f4n",
+      "attention": 0.09563731402158737
+    },
+    {
+      "team": "Guernsey",
+      "attention": 0.09512640535831451
+    },
+    {
+      "team": "Hitra",
+      "attention": 0.08966337144374847
+    },
+    {
+      "team": "Orkney",
+      "attention": 0.08948437869548798
+    },
+    {
+      "team": "Isle of Man",
+      "attention": 0.08745303750038147
+    },
+    {
+      "team": "Western Isles",
+      "attention": 0.08664343506097794
+    },
+    {
+      "team": "Shetland",
+      "attention": 0.08637521415948868
+    }
+  ],
+  "Jordan": [
+    {
+      "team": "Taiwan",
+      "attention": 0.027683410793542862
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.026812592521309853
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.02569747529923916
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.025621062144637108
+    },
+    {
+      "team": "Pakistan",
+      "attention": 0.024687357246875763
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.02359965071082115
+    },
+    {
+      "team": "India",
+      "attention": 0.02344847470521927
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.01979866251349449
+    }
+  ],
+  "Kazakhstan": [
+    {
+      "team": "San Marino",
+      "attention": 0.055853795260190964
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.043818872421979904
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.034404247999191284
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.026662981137633324
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.024826809763908386
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.023729654029011726
+    },
+    {
+      "team": "Comoros",
+      "attention": 0.02164844609797001
+    },
+    {
+      "team": "Kyrgyzstan",
+      "attention": 0.021576864644885063
+    }
+  ],
+  "Kenya": [
+    {
+      "team": "Seychelles",
+      "attention": 0.04124803468585014
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.03218580409884453
+    },
+    {
+      "team": "Chad",
+      "attention": 0.030198611319065094
+    },
+    {
+      "team": "Pakistan",
+      "attention": 0.02887578122317791
+    },
+    {
+      "team": "India",
+      "attention": 0.027108337730169296
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.026225462555885315
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.026162758469581604
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.024754922837018967
+    }
+  ],
+  "Kosovo": [
+    {
+      "team": "San Marino",
+      "attention": 0.04417102038860321
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.028432223945856094
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.02755814604461193
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.024487659335136414
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.024272633716464043
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.024066071957349777
+    },
+    {
+      "team": "Malta",
+      "attention": 0.023779544979333878
+    },
+    {
+      "team": "Hungary",
+      "attention": 0.023295629769563675
+    }
+  ],
+  "Kuwait": [
+    {
+      "team": "Laos",
+      "attention": 0.05297016724944115
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.03861314058303833
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.03708278387784958
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.03577942028641701
+    },
+    {
+      "team": "Pakistan",
+      "attention": 0.03425026684999466
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.03286046162247658
+    },
+    {
+      "team": "India",
+      "attention": 0.0324268564581871
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.03000153787434101
+    }
+  ],
+  "Kyrgyzstan": [
+    {
+      "team": "Macau",
+      "attention": 0.08311744034290314
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.05881659686565399
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.05368678644299507
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.0423918291926384
+    },
+    {
+      "team": "India",
+      "attention": 0.0359012596309185
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.03581246733665466
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.03262419253587723
+    },
+    {
+      "team": "Singapore",
+      "attention": 0.027944291010499
+    }
+  ],
+  "K\u00e1rp\u00e1talja": [
+    {
+      "team": "Tibet",
+      "attention": 0.17227819561958313
+    },
+    {
+      "team": "Sz\u00e9kely Land",
+      "attention": 0.12231597304344177
+    },
+    {
+      "team": "South Ossetia",
+      "attention": 0.12010525166988373
+    },
+    {
+      "team": "Felvid\u00e9k",
+      "attention": 0.11924867331981659
+    },
+    {
+      "team": "Ellan Vannin",
+      "attention": 0.11817959696054459
+    },
+    {
+      "team": "Abkhazia",
+      "attention": 0.11589707434177399
+    },
+    {
+      "team": "Northern Cyprus",
+      "attention": 0.11523635685443878
+    }
+  ],
+  "Laos": [
+    {
+      "team": "Macau",
+      "attention": 0.07067669928073883
+    },
+    {
+      "team": "Bhutan",
+      "attention": 0.061173319816589355
+    },
+    {
+      "team": "Timor-Leste",
+      "attention": 0.05975016579031944
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.05248131603002548
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.048769041895866394
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.04803527519106865
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.04024060070514679
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.03989022597670555
+    }
+  ],
+  "Latvia": [
+    {
+      "team": "San Marino",
+      "attention": 0.0740213617682457
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.057523079216480255
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.04502197355031967
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.043179675936698914
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.035080064088106155
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.03030220791697502
+    },
+    {
+      "team": "Armenia",
+      "attention": 0.027233080938458443
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.02704649418592453
+    }
+  ],
+  "Lebanon": [
+    {
+      "team": "Bhutan",
+      "attention": 0.047004275023937225
+    },
+    {
+      "team": "Timor-Leste",
+      "attention": 0.04445628821849823
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.04006810858845711
+    },
+    {
+      "team": "Laos",
+      "attention": 0.03974003344774246
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.03626929968595505
+    },
+    {
+      "team": "Djibouti",
+      "attention": 0.03516010940074921
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.030133362859487534
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.027966737747192383
+    }
+  ],
+  "Lesotho": [
+    {
+      "team": "Seychelles",
+      "attention": 0.07715950906276703
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.04856054484844208
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.046540938317775726
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.039292171597480774
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.03595011681318283
+    },
+    {
+      "team": "Comoros",
+      "attention": 0.03526942431926727
+    },
+    {
+      "team": "Botswana",
+      "attention": 0.034927405416965485
+    },
+    {
+      "team": "Namibia",
+      "attention": 0.0347762405872345
+    }
+  ],
+  "Liberia": [
+    {
+      "team": "Djibouti",
+      "attention": 0.07101093977689743
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.055548496544361115
+    },
+    {
+      "team": "Chad",
+      "attention": 0.054316990077495575
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.040551427751779556
+    },
+    {
+      "team": "Congo",
+      "attention": 0.038915276527404785
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.037417180836200714
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.035970933735370636
+    },
+    {
+      "team": "Burundi",
+      "attention": 0.03487033024430275
+    }
+  ],
+  "Libya": [
+    {
+      "team": "Seychelles",
+      "attention": 0.06570513546466827
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.049296293407678604
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.041586022824048996
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.0388866551220417
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.031960636377334595
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.030927106738090515
+    },
+    {
+      "team": "Botswana",
+      "attention": 0.030167751014232635
+    },
+    {
+      "team": "Indonesia",
+      "attention": 0.02999153360724449
+    }
+  ],
+  "Liechtenstein": [
+    {
+      "team": "San Marino",
+      "attention": 0.07477954775094986
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.04655075818300247
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.044551268219947815
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.037247732281684875
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.03588488698005676
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.03467677906155586
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.03066370263695717
+    },
+    {
+      "team": "Armenia",
+      "attention": 0.029302086681127548
+    }
+  ],
+  "Lithuania": [
+    {
+      "team": "San Marino",
+      "attention": 0.07612679153680801
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.0436873733997345
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.03521059453487396
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.03262476995587349
+    },
+    {
+      "team": "Armenia",
+      "attention": 0.027049744501709938
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.026779022067785263
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.025455432012677193
+    },
+    {
+      "team": "Luxembourg",
+      "attention": 0.02503148280084133
+    }
+  ],
+  "Luxembourg": [
+    {
+      "team": "San Marino",
+      "attention": 0.07809138298034668
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.06035429984331131
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.03632331266999245
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.03358324617147446
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.031305037438869476
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.027814291417598724
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.026190420612692833
+    },
+    {
+      "team": "Malta",
+      "attention": 0.025183923542499542
+    }
+  ],
+  "Macau": [
+    {
+      "team": "Bhutan",
+      "attention": 0.07238436490297318
+    },
+    {
+      "team": "Northern Mariana Islands",
+      "attention": 0.06760565936565399
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.06275521963834763
+    },
+    {
+      "team": "Laos",
+      "attention": 0.06256686896085739
+    },
+    {
+      "team": "Guam",
+      "attention": 0.05965270847082138
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.058940138667821884
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.04744569584727287
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.0470569021999836
+    }
+  ],
+  "Madagascar": [
+    {
+      "team": "Seychelles",
+      "attention": 0.043416015803813934
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.042670838534832
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.032755009829998016
+    },
+    {
+      "team": "Chad",
+      "attention": 0.03207651898264885
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.0284590907394886
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.02675269916653633
+    },
+    {
+      "team": "Congo",
+      "attention": 0.024051114916801453
+    },
+    {
+      "team": "Kenya",
+      "attention": 0.023545384407043457
+    }
+  ],
+  "Malawi": [
+    {
+      "team": "Seychelles",
+      "attention": 0.05751579999923706
+    },
+    {
+      "team": "Djibouti",
+      "attention": 0.055603496730327606
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.043175339698791504
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.039310552179813385
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.0368206650018692
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.036701735109090805
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.034612320363521576
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.028408752754330635
+    }
+  ],
+  "Malaysia": [
+    {
+      "team": "Macau",
+      "attention": 0.03596189618110657
+    },
+    {
+      "team": "Bhutan",
+      "attention": 0.03120705485343933
+    },
+    {
+      "team": "Timor-Leste",
+      "attention": 0.02967461198568344
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.028536349534988403
+    },
+    {
+      "team": "Philippines",
+      "attention": 0.028317617252469063
+    },
+    {
+      "team": "Laos",
+      "attention": 0.028163474053144455
+    },
+    {
+      "team": "Singapore",
+      "attention": 0.026775669306516647
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.026759102940559387
+    }
+  ],
+  "Maldives": [
+    {
+      "team": "Bhutan",
+      "attention": 0.05745695158839226
+    },
+    {
+      "team": "Timor-Leste",
+      "attention": 0.05561722069978714
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.0492059551179409
+    },
+    {
+      "team": "Laos",
+      "attention": 0.04881921410560608
+    },
+    {
+      "team": "Seychelles",
+      "attention": 0.047548435628414154
+    },
+    {
+      "team": "Guam",
+      "attention": 0.04608205705881119
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.03679459169507027
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.03624311089515686
+    }
+  ],
+  "Mali": [
+    {
+      "team": "Chad",
+      "attention": 0.042777203023433685
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.03682950139045715
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.03446931764483452
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.03141207993030548
+    },
+    {
+      "team": "Congo",
+      "attention": 0.03003292717039585
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.02877407893538475
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.027145616710186005
+    },
+    {
+      "team": "Burundi",
+      "attention": 0.026736564934253693
+    }
+  ],
+  "Malta": [
+    {
+      "team": "San Marino",
+      "attention": 0.06185019016265869
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.04867777228355408
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.03825531527400017
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.036864448338747025
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.029957719147205353
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.02783743105828762
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.02630401961505413
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.023697610944509506
+    }
+  ],
+  "Martinique": [
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.07713249325752258
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.06943786144256592
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.06755684316158295
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.06475721299648285
+    },
+    {
+      "team": "Saint Lucia",
+      "attention": 0.05003080517053604
+    },
+    {
+      "team": "Puerto Rico",
+      "attention": 0.04287730157375336
+    },
+    {
+      "team": "Dominican Republic",
+      "attention": 0.042398907244205475
+    },
+    {
+      "team": "Cuba",
+      "attention": 0.04080946370959282
+    }
+  ],
+  "Mauritania": [
+    {
+      "team": "South Sudan",
+      "attention": 0.04284445941448212
+    },
+    {
+      "team": "Congo",
+      "attention": 0.033632293343544006
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.03267691284418106
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.03123578429222107
+    },
+    {
+      "team": "Yemen",
+      "attention": 0.030761033296585083
+    },
+    {
+      "team": "Burundi",
+      "attention": 0.030402332544326782
+    },
+    {
+      "team": "Comoros",
+      "attention": 0.02910815179347992
+    },
+    {
+      "team": "Botswana",
+      "attention": 0.02884175442159176
+    }
+  ],
+  "Mauritius": [
+    {
+      "team": "Macau",
+      "attention": 0.06520619988441467
+    },
+    {
+      "team": "Seychelles",
+      "attention": 0.04463839903473854
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.04359428584575653
+    },
+    {
+      "team": "Djibouti",
+      "attention": 0.04329674690961838
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.034835439175367355
+    },
+    {
+      "team": "Chad",
+      "attention": 0.03415251523256302
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.03323807194828987
+    },
+    {
+      "team": "Pakistan",
+      "attention": 0.03219502419233322
+    }
+  ],
+  "Mayotte": [
+    {
+      "team": "Seychelles",
+      "attention": 0.2008056640625
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.19914282858371735
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.14114733040332794
+    },
+    {
+      "team": "Madagascar",
+      "attention": 0.11827206611633301
+    },
+    {
+      "team": "Comoros",
+      "attention": 0.11635133624076843
+    },
+    {
+      "team": "R\u00e9union",
+      "attention": 0.10875923931598663
+    }
+  ],
+  "Menorca": [
+    {
+      "team": "Alderney",
+      "attention": 0.17210091650485992
+    },
+    {
+      "team": "Western Isles",
+      "attention": 0.11642944067716599
+    },
+    {
+      "team": "\u00c5land Islands",
+      "attention": 0.1148756742477417
+    },
+    {
+      "team": "Orkney",
+      "attention": 0.10942918062210083
+    },
+    {
+      "team": "Shetland",
+      "attention": 0.10537227988243103
+    },
+    {
+      "team": "Greenland",
+      "attention": 0.10218575596809387
+    },
+    {
+      "team": "Jersey",
+      "attention": 0.08966871351003647
+    },
+    {
+      "team": "Guernsey",
+      "attention": 0.08813200891017914
+    }
+  ],
+  "Mexico": [
+    {
+      "team": "Cuba",
+      "attention": 0.02084887959063053
+    },
+    {
+      "team": "Germany",
+      "attention": 0.020398220047354698
+    },
+    {
+      "team": "El Salvador",
+      "attention": 0.0195574052631855
+    },
+    {
+      "team": "Bermuda",
+      "attention": 0.019408900290727615
+    },
+    {
+      "team": "Japan",
+      "attention": 0.018812812864780426
+    },
+    {
+      "team": "Jamaica",
+      "attention": 0.018721804022789
+    },
+    {
+      "team": "Belgium",
+      "attention": 0.018617456778883934
+    },
+    {
+      "team": "Cameroon",
+      "attention": 0.018475404009222984
+    }
+  ],
+  "Moldova": [
+    {
+      "team": "San Marino",
+      "attention": 0.06685103476047516
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.05173638090491295
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.0407390333712101
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.03885496407747269
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.02989012375473976
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.02775433100759983
+    },
+    {
+      "team": "Armenia",
+      "attention": 0.0250217467546463
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.024815784767270088
+    }
+  ],
+  "Mongolia": [
+    {
+      "team": "Macau",
+      "attention": 0.06913053244352341
+    },
+    {
+      "team": "Timor-Leste",
+      "attention": 0.05821777135133743
+    },
+    {
+      "team": "Northern Mariana Islands",
+      "attention": 0.05521117150783539
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.0510995015501976
+    },
+    {
+      "team": "Laos",
+      "attention": 0.05080106854438782
+    },
+    {
+      "team": "Guam",
+      "attention": 0.048424459993839264
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.039286259561777115
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.03926480561494827
+    }
+  ],
+  "Montenegro": [
+    {
+      "team": "Liechtenstein",
+      "attention": 0.04697167128324509
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.037017811089754105
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.03565298393368721
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.029039613902568817
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.02715211734175682
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.025528481230139732
+    },
+    {
+      "team": "Lebanon",
+      "attention": 0.024859609082341194
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.024021975696086884
+    }
+  ],
+  "Montserrat": [
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.08385933935642242
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.07333602011203766
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.07272741198539734
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.07164876163005829
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.06436087936162949
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.0502377450466156
+    },
+    {
+      "team": "Saint Lucia",
+      "attention": 0.049830008298158646
+    },
+    {
+      "team": "Belize",
+      "attention": 0.04959087818861008
+    }
+  ],
+  "Morocco": [
+    {
+      "team": "Estonia",
+      "attention": 0.014995481818914413
+    },
+    {
+      "team": "Kenya",
+      "attention": 0.014903654344379902
+    },
+    {
+      "team": "Malawi",
+      "attention": 0.014806387946009636
+    },
+    {
+      "team": "Zimbabwe",
+      "attention": 0.014590057544410229
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.01444757916033268
+    },
+    {
+      "team": "Uganda",
+      "attention": 0.014228513464331627
+    },
+    {
+      "team": "Togo",
+      "attention": 0.014173786155879498
+    },
+    {
+      "team": "Congo",
+      "attention": 0.01408831961452961
+    }
+  ],
+  "Mozambique": [
+    {
+      "team": "Seychelles",
+      "attention": 0.06038372963666916
+    },
+    {
+      "team": "Somalia",
+      "attention": 0.053408000618219376
+    },
+    {
+      "team": "Chad",
+      "attention": 0.044509582221508026
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.038164399564266205
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.03602919355034828
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.032980553805828094
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.028540845960378647
+    },
+    {
+      "team": "Botswana",
+      "attention": 0.027608375996351242
+    }
+  ],
+  "Myanmar": [
+    {
+      "team": "Macau",
+      "attention": 0.06223486363887787
+    },
+    {
+      "team": "Timor-Leste",
+      "attention": 0.051424019038677216
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.04557041823863983
+    },
+    {
+      "team": "Laos",
+      "attention": 0.04518668353557587
+    },
+    {
+      "team": "Guam",
+      "attention": 0.04261939227581024
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.04171270877122879
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.033798351883888245
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.03314090520143509
+    }
+  ],
+  "Namibia": [
+    {
+      "team": "Seychelles",
+      "attention": 0.06529119610786438
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.05013330653309822
+    },
+    {
+      "team": "Chad",
+      "attention": 0.04906211793422699
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.04180913418531418
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.04006959870457649
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.03686760738492012
+    },
+    {
+      "team": "Congo",
+      "attention": 0.034949421882629395
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.03280029445886612
+    }
+  ],
+  "Nepal": [
+    {
+      "team": "Macau",
+      "attention": 0.06761123239994049
+    },
+    {
+      "team": "Bhutan",
+      "attention": 0.058089226484298706
+    },
+    {
+      "team": "Timor-Leste",
+      "attention": 0.056243766099214554
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.049940142780542374
+    },
+    {
+      "team": "Laos",
+      "attention": 0.04960940033197403
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.04529454559087753
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.037301018834114075
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.03673211485147476
+    }
+  ],
+  "Netherlands": [
+    {
+      "team": "Gibraltar",
+      "attention": 0.021501222625374794
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.020807959139347076
+    },
+    {
+      "team": "Germany",
+      "attention": 0.020291326567530632
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.020280351862311363
+    },
+    {
+      "team": "Malta",
+      "attention": 0.020204050466418266
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.019885815680027008
+    },
+    {
+      "team": "Austria",
+      "attention": 0.019774066284298897
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.019435781985521317
+    }
+  ],
+  "New Caledonia": [
+    {
+      "team": "American Samoa",
+      "attention": 0.10773500055074692
+    },
+    {
+      "team": "Tonga",
+      "attention": 0.07694710791110992
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.0713929831981659
+    },
+    {
+      "team": "Cook Islands",
+      "attention": 0.07133348286151886
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.06197606772184372
+    },
+    {
+      "team": "Tuvalu",
+      "attention": 0.06112672761082649
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.05789176747202873
+    },
+    {
+      "team": "Samoa",
+      "attention": 0.05493827164173126
+    }
+  ],
+  "New Zealand": [
+    {
+      "team": "Taiwan",
+      "attention": 0.046795960515737534
+    },
+    {
+      "team": "India",
+      "attention": 0.038738444447517395
+    },
+    {
+      "team": "Samoa",
+      "attention": 0.03489856794476509
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.03392515704035759
+    },
+    {
+      "team": "Solomon Islands",
+      "attention": 0.03068602830171585
+    },
+    {
+      "team": "Fiji",
+      "attention": 0.02887909859418869
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.028155803680419922
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.024549465626478195
+    }
+  ],
+  "Nicaragua": [
+    {
+      "team": "Bahamas",
+      "attention": 0.06968033313751221
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.06403753161430359
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.05739179998636246
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.04294769465923309
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.04112689569592476
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.03738677501678467
+    },
+    {
+      "team": "Belize",
+      "attention": 0.03131388500332832
+    },
+    {
+      "team": "Dominican Republic",
+      "attention": 0.02795419655740261
+    }
+  ],
+  "Niger": [
+    {
+      "team": "Djibouti",
+      "attention": 0.0565003901720047
+    },
+    {
+      "team": "Somalia",
+      "attention": 0.051660649478435516
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.050353191792964935
+    },
+    {
+      "team": "Chad",
+      "attention": 0.04329198598861694
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.03531051427125931
+    },
+    {
+      "team": "Congo",
+      "attention": 0.031081397086381912
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.029904842376708984
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.028144262731075287
+    }
+  ],
+  "Nigeria": [
+    {
+      "team": "Seychelles",
+      "attention": 0.02804049476981163
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.020960306748747826
+    },
+    {
+      "team": "Yemen",
+      "attention": 0.020102856680750847
+    },
+    {
+      "team": "Zimbabwe",
+      "attention": 0.017956389114260674
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.017751406878232956
+    },
+    {
+      "team": "Uganda",
+      "attention": 0.017527107149362564
+    },
+    {
+      "team": "Togo",
+      "attention": 0.0174481850117445
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.017383750528097153
+    }
+  ],
+  "North Korea": [
+    {
+      "team": "Guam",
+      "attention": 0.07242399454116821
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.07085774093866348
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.05553611367940903
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.05261559039354324
+    },
+    {
+      "team": "India",
+      "attention": 0.04703398793935776
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.04185757786035538
+    },
+    {
+      "team": "Yemen",
+      "attention": 0.03428621217608452
+    },
+    {
+      "team": "Philippines",
+      "attention": 0.03387599438428879
+    }
+  ],
+  "North Macedonia": [
+    {
+      "team": "Liechtenstein",
+      "attention": 0.060823529958724976
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.04525499790906906
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.03618788719177246
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.03345121815800667
+    },
+    {
+      "team": "Armenia",
+      "attention": 0.02764527127146721
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.027638627216219902
+    },
+    {
+      "team": "Luxembourg",
+      "attention": 0.025523675605654716
+    },
+    {
+      "team": "Malta",
+      "attention": 0.02497776784002781
+    }
+  ],
+  "Northern Cyprus": [
+    {
+      "team": "Tibet",
+      "attention": 0.13272321224212646
+    },
+    {
+      "team": "Barawa",
+      "attention": 0.10799698531627655
+    },
+    {
+      "team": "Raetia",
+      "attention": 0.10400161147117615
+    },
+    {
+      "team": "United Koreans in Japan",
+      "attention": 0.10347497463226318
+    },
+    {
+      "team": "Sz\u00e9kely Land",
+      "attention": 0.09577612578868866
+    },
+    {
+      "team": "South Ossetia",
+      "attention": 0.09389650076627731
+    },
+    {
+      "team": "Abkhazia",
+      "attention": 0.0907634049654007
+    },
+    {
+      "team": "K\u00e1rp\u00e1talja",
+      "attention": 0.09056806564331055
+    }
+  ],
+  "Northern Ireland": [
+    {
+      "team": "San Marino",
+      "attention": 0.05261511355638504
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.032793764024972916
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.023986725136637688
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.023147908970713615
+    },
+    {
+      "team": "Germany",
+      "attention": 0.02297767624258995
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.022768745198845863
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.02251458168029785
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.022292625159025192
+    }
+  ],
+  "Northern Mariana Islands": [
+    {
+      "team": "Macau",
+      "attention": 0.1707703173160553
+    },
+    {
+      "team": "American Samoa",
+      "attention": 0.15841951966285706
+    },
+    {
+      "team": "Guam",
+      "attention": 0.12869428098201752
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.12699104845523834
+    },
+    {
+      "team": "Tuvalu",
+      "attention": 0.10665109753608704
+    },
+    {
+      "team": "Fiji",
+      "attention": 0.08847974240779877
+    },
+    {
+      "team": "Tahiti",
+      "attention": 0.07921707630157471
+    }
+  ],
+  "Norway": [
+    {
+      "team": "San Marino",
+      "attention": 0.03450556844472885
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.02233404852449894
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.021913491189479828
+    },
+    {
+      "team": "Germany",
+      "attention": 0.021880555897951126
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.02165253832936287
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.02145010605454445
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.021414771676063538
+    },
+    {
+      "team": "Malta",
+      "attention": 0.021183278411626816
+    }
+  ],
+  "Oman": [
+    {
+      "team": "Bhutan",
+      "attention": 0.05369025468826294
+    },
+    {
+      "team": "Guam",
+      "attention": 0.041583165526390076
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.04024636000394821
+    },
+    {
+      "team": "Somalia",
+      "attention": 0.036697812378406525
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.03199120610952377
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.030958687886595726
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.029670633375644684
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.027594855055212975
+    }
+  ],
+  "Orkney": [
+    {
+      "team": "Fr\u00f8ya",
+      "attention": 0.12734757363796234
+    },
+    {
+      "team": "Alderney",
+      "attention": 0.118033766746521
+    },
+    {
+      "team": "Hitra",
+      "attention": 0.09495134651660919
+    },
+    {
+      "team": "Western Isles",
+      "attention": 0.08755244314670563
+    },
+    {
+      "team": "Greenland",
+      "attention": 0.0831460952758789
+    },
+    {
+      "team": "Shetland",
+      "attention": 0.08272021263837814
+    },
+    {
+      "team": "Menorca",
+      "attention": 0.08233579993247986
+    },
+    {
+      "team": "Jersey",
+      "attention": 0.08178708702325821
+    }
+  ],
+  "Padania": [
+    {
+      "team": "Tuvalu",
+      "attention": 0.1116316169500351
+    },
+    {
+      "team": "Raetia",
+      "attention": 0.0918676108121872
+    },
+    {
+      "team": "S\u00e1pmi",
+      "attention": 0.08543769270181656
+    },
+    {
+      "team": "Western Armenia",
+      "attention": 0.0848771184682846
+    },
+    {
+      "team": "Sz\u00e9kely Land",
+      "attention": 0.08372955024242401
+    },
+    {
+      "team": "South Ossetia",
+      "attention": 0.0817854255437851
+    },
+    {
+      "team": "Felvid\u00e9k",
+      "attention": 0.08107027411460876
+    },
+    {
+      "team": "Panjab",
+      "attention": 0.07929658889770508
+    }
+  ],
+  "Pakistan": [
+    {
+      "team": "Bhutan",
+      "attention": 0.09206510335206985
+    },
+    {
+      "team": "Djibouti",
+      "attention": 0.07216048240661621
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.07152464985847473
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.05772259086370468
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.057501938194036484
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.055197909474372864
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.054190173745155334
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.051232676953077316
+    }
+  ],
+  "Palestine": [
+    {
+      "team": "Bhutan",
+      "attention": 0.06483189761638641
+    },
+    {
+      "team": "Timor-Leste",
+      "attention": 0.061876412481069565
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.04937973618507385
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.048899658024311066
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.039098046720027924
+    },
+    {
+      "team": "Pakistan",
+      "attention": 0.0354323610663414
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.03390173614025116
+    },
+    {
+      "team": "India",
+      "attention": 0.033212631940841675
+    }
+  ],
+  "Panama": [
+    {
+      "team": "Anguilla",
+      "attention": 0.040002595633268356
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.027244236320257187
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.025559375062584877
+    },
+    {
+      "team": "Guyana",
+      "attention": 0.023577233776450157
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.022252388298511505
+    },
+    {
+      "team": "Grenada",
+      "attention": 0.02066192962229252
+    },
+    {
+      "team": "Cuba",
+      "attention": 0.020529288798570633
+    },
+    {
+      "team": "Belize",
+      "attention": 0.019614165648818016
+    }
+  ],
+  "Panjab": [
+    {
+      "team": "Alderney",
+      "attention": 0.12271120399236679
+    },
+    {
+      "team": "Chagos Islands",
+      "attention": 0.11010901629924774
+    },
+    {
+      "team": "Barawa",
+      "attention": 0.09878066182136536
+    },
+    {
+      "team": "United Koreans in Japan",
+      "attention": 0.09450900554656982
+    },
+    {
+      "team": "S\u00e1pmi",
+      "attention": 0.08826828747987747
+    },
+    {
+      "team": "Western Armenia",
+      "attention": 0.08759482204914093
+    },
+    {
+      "team": "Jersey",
+      "attention": 0.08413977921009064
+    },
+    {
+      "team": "Ellan Vannin",
+      "attention": 0.08009513467550278
+    }
+  ],
+  "Papua New Guinea": [
+    {
+      "team": "Sri Lanka",
+      "attention": 0.0749855563044548
+    },
+    {
+      "team": "Tonga",
+      "attention": 0.07358337938785553
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.07196652144193649
+    },
+    {
+      "team": "Philippines",
+      "attention": 0.07051938027143478
+    },
+    {
+      "team": "Cook Islands",
+      "attention": 0.0690019354224205
+    },
+    {
+      "team": "Singapore",
+      "attention": 0.0665086880326271
+    },
+    {
+      "team": "Tuvalu",
+      "attention": 0.058747969567775726
+    },
+    {
+      "team": "Samoa",
+      "attention": 0.056518957018852234
+    }
+  ],
+  "Paraguay": [
+    {
+      "team": "Bulgaria",
+      "attention": 0.036359965801239014
+    },
+    {
+      "team": "China",
+      "attention": 0.03541402891278267
+    },
+    {
+      "team": "Japan",
+      "attention": 0.033728741109371185
+    },
+    {
+      "team": "Jamaica",
+      "attention": 0.03366219997406006
+    },
+    {
+      "team": "South Korea",
+      "attention": 0.03308157995343208
+    },
+    {
+      "team": "Chile",
+      "attention": 0.03298842906951904
+    },
+    {
+      "team": "Argentina",
+      "attention": 0.032622501254081726
+    },
+    {
+      "team": "South Africa",
+      "attention": 0.03242656588554382
+    }
+  ],
+  "Peru": [
+    {
+      "team": "Dominican Republic",
+      "attention": 0.037576235830783844
+    },
+    {
+      "team": "Nicaragua",
+      "attention": 0.033641114830970764
+    },
+    {
+      "team": "El Salvador",
+      "attention": 0.03113960288465023
+    },
+    {
+      "team": "Trinidad and Tobago",
+      "attention": 0.028760911896824837
+    },
+    {
+      "team": "Qatar",
+      "attention": 0.026985540986061096
+    },
+    {
+      "team": "Germany",
+      "attention": 0.02645896002650261
+    },
+    {
+      "team": "Iceland",
+      "attention": 0.02490854449570179
+    },
+    {
+      "team": "Guatemala",
+      "attention": 0.024728775024414062
+    }
+  ],
+  "Philippines": [
+    {
+      "team": "Timor-Leste",
+      "attention": 0.037903983145952225
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.03744443133473396
+    },
+    {
+      "team": "Laos",
+      "attention": 0.036857396364212036
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.03565480560064316
+    },
+    {
+      "team": "Guam",
+      "attention": 0.035573456436395645
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.03510112315416336
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.03425383195281029
+    },
+    {
+      "team": "Singapore",
+      "attention": 0.03319457918405533
+    }
+  ],
+  "Poland": [
+    {
+      "team": "San Marino",
+      "attention": 0.03895944356918335
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.024707110598683357
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.024034110829234123
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.019629450514912605
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.01922471448779106
+    },
+    {
+      "team": "Germany",
+      "attention": 0.019096529111266136
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.019016312435269356
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.0188459400087595
+    }
+  ],
+  "Portugal": [
+    {
+      "team": "Liechtenstein",
+      "attention": 0.020783549174666405
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.019107267260551453
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.018985966220498085
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.018574334681034088
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.01831655576825142
+    },
+    {
+      "team": "Germany",
+      "attention": 0.018255820497870445
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.018237881362438202
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.018122004345059395
+    }
+  ],
+  "Puerto Rico": [
+    {
+      "team": "Bahamas",
+      "attention": 0.06247326731681824
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.05829906836152077
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.052596285939216614
+    },
+    {
+      "team": "Guam",
+      "attention": 0.051242440938949585
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.045051075518131256
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.04489396885037422
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.04232250154018402
+    },
+    {
+      "team": "India",
+      "attention": 0.03491200506687164
+    }
+  ],
+  "Qatar": [
+    {
+      "team": "Bhutan",
+      "attention": 0.047978609800338745
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.03545668348670006
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.03216932713985443
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.026697445660829544
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.02514607086777687
+    },
+    {
+      "team": "India",
+      "attention": 0.02315141260623932
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.02290062978863716
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.019448179751634598
+    }
+  ],
+  "Raetia": [
+    {
+      "team": "Tibet",
+      "attention": 0.21350377798080444
+    },
+    {
+      "team": "Chagos Islands",
+      "attention": 0.1736740618944168
+    },
+    {
+      "team": "Sz\u00e9kely Land",
+      "attention": 0.1295316517353058
+    },
+    {
+      "team": "Tamil Eelam",
+      "attention": 0.11157675087451935
+    },
+    {
+      "team": "Padania",
+      "attention": 0.11048838496208191
+    },
+    {
+      "team": "Northern Cyprus",
+      "attention": 0.10936621576547623
+    }
+  ],
+  "Republic of Ireland": [
+    {
+      "team": "Andorra",
+      "attention": 0.02687261253595352
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.02614930272102356
+    },
+    {
+      "team": "Grenada",
+      "attention": 0.02360767126083374
+    },
+    {
+      "team": "Germany",
+      "attention": 0.023157639428973198
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.02276705950498581
+    },
+    {
+      "team": "Malta",
+      "attention": 0.02255798876285553
+    },
+    {
+      "team": "Austria",
+      "attention": 0.0224500373005867
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.022097956389188766
+    }
+  ],
+  "Romania": [
+    {
+      "team": "San Marino",
+      "attention": 0.050692230463027954
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.04051101207733154
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.03173534944653511
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.024537190794944763
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.022451668977737427
+    },
+    {
+      "team": "Germany",
+      "attention": 0.022272326052188873
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.021784156560897827
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.02148345299065113
+    }
+  ],
+  "Russia": [
+    {
+      "team": "San Marino",
+      "attention": 0.024079278111457825
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.023550396785140038
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.020023465156555176
+    },
+    {
+      "team": "Vietnam",
+      "attention": 0.01833779364824295
+    },
+    {
+      "team": "Tajikistan",
+      "attention": 0.01720653660595417
+    },
+    {
+      "team": "Grenada",
+      "attention": 0.016485115513205528
+    },
+    {
+      "team": "Cuba",
+      "attention": 0.01636643521487713
+    },
+    {
+      "team": "Germany",
+      "attention": 0.016258519142866135
+    }
+  ],
+  "Rwanda": [
+    {
+      "team": "Seychelles",
+      "attention": 0.0647759884595871
+    },
+    {
+      "team": "Somalia",
+      "attention": 0.05758408457040787
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.041239336133003235
+    },
+    {
+      "team": "Congo",
+      "attention": 0.03426115959882736
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.032881900668144226
+    },
+    {
+      "team": "Grenada",
+      "attention": 0.03271540254354477
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.031896065920591354
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.031503092497587204
+    }
+  ],
+  "R\u00e9union": [
+    {
+      "team": "Seychelles",
+      "attention": 0.20981191098690033
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.20742642879486084
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.1457160860300064
+    },
+    {
+      "team": "Madagascar",
+      "attention": 0.11903037130832672
+    },
+    {
+      "team": "Comoros",
+      "attention": 0.11070507764816284
+    },
+    {
+      "team": "Mayotte",
+      "attention": 0.10663443803787231
+    }
+  ],
+  "Saint Kitts and Nevis": [
+    {
+      "team": "Bahamas",
+      "attention": 0.04887223243713379
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.0458136610686779
+    },
+    {
+      "team": "San Marino",
+      "attention": 0.044795263558626175
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.041017234325408936
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.03552258387207985
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.0354471281170845
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.03306020051240921
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.03176536411046982
+    }
+  ],
+  "Saint Lucia": [
+    {
+      "team": "Anguilla",
+      "attention": 0.07555383443832397
+    },
+    {
+      "team": "San Marino",
+      "attention": 0.07391434907913208
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.059330567717552185
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.05846608430147171
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.0524149052798748
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.05075641721487045
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.04646826535463333
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.04178386554121971
+    }
+  ],
+  "Saint Martin": [
+    {
+      "team": "Anguilla",
+      "attention": 0.09497573971748352
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.0860665962100029
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.0748959332704544
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.07424040883779526
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.07170763611793518
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.06776850670576096
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.06514645367860794
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.05700783059000969
+    }
+  ],
+  "Saint Vincent and the Grenadines": [
+    {
+      "team": "Bahamas",
+      "attention": 0.06312263011932373
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.05930985510349274
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.052959877997636795
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.04487284645438194
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.04445396363735199
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.04188700020313263
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.03912367671728134
+    },
+    {
+      "team": "Guyana",
+      "attention": 0.037939589470624924
+    }
+  ],
+  "Samoa": [
+    {
+      "team": "American Samoa",
+      "attention": 0.17503023147583008
+    },
+    {
+      "team": "Tonga",
+      "attention": 0.12421712279319763
+    },
+    {
+      "team": "Cook Islands",
+      "attention": 0.11776059120893478
+    },
+    {
+      "team": "Solomon Islands",
+      "attention": 0.08295152336359024
+    },
+    {
+      "team": "Fiji",
+      "attention": 0.08029273897409439
+    },
+    {
+      "team": "Vanuatu",
+      "attention": 0.07057216763496399
+    },
+    {
+      "team": "Papua New Guinea",
+      "attention": 0.0696675255894661
+    },
+    {
+      "team": "Tahiti",
+      "attention": 0.06496892124414444
+    }
+  ],
+  "San Marino": [
+    {
+      "team": "Seychelles",
+      "attention": 0.05804552137851715
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.050577424466609955
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.04066403955221176
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.038936126977205276
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.03539150953292847
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.03260694444179535
+    },
+    {
+      "team": "Saint Lucia",
+      "attention": 0.03153831511735916
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.030421055853366852
+    }
+  ],
+  "Saudi Arabia": [
+    {
+      "team": "Timor-Leste",
+      "attention": 0.04148450493812561
+    },
+    {
+      "team": "Laos",
+      "attention": 0.035617563873529434
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.023889658972620964
+    },
+    {
+      "team": "Pakistan",
+      "attention": 0.022920355200767517
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.018343839794397354
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.017463741824030876
+    },
+    {
+      "team": "Singapore",
+      "attention": 0.01701868325471878
+    },
+    {
+      "team": "Yemen",
+      "attention": 0.016245229169726372
+    }
+  ],
+  "Scotland": [
+    {
+      "team": "San Marino",
+      "attention": 0.03381131961941719
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.027964670211076736
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.022206991910934448
+    },
+    {
+      "team": "Germany",
+      "attention": 0.02151634357869625
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.021425725892186165
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.02127031236886978
+    },
+    {
+      "team": "Malta",
+      "attention": 0.021004267036914825
+    },
+    {
+      "team": "Austria",
+      "attention": 0.020867979153990746
+    }
+  ],
+  "Senegal": [
+    {
+      "team": "Kenya",
+      "attention": 0.019306516274809837
+    },
+    {
+      "team": "Malawi",
+      "attention": 0.01917228102684021
+    },
+    {
+      "team": "Zimbabwe",
+      "attention": 0.01889287680387497
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.018696732819080353
+    },
+    {
+      "team": "Uganda",
+      "attention": 0.018430713564157486
+    },
+    {
+      "team": "Togo",
+      "attention": 0.018358806148171425
+    },
+    {
+      "team": "Congo",
+      "attention": 0.01821591518819332
+    },
+    {
+      "team": "Ivory Coast",
+      "attention": 0.018206020817160606
+    }
+  ],
+  "Serbia": [
+    {
+      "team": "Andorra",
+      "attention": 0.026037385687232018
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.02053084783256054
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.019448529928922653
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.019203728064894676
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.019200775772333145
+    },
+    {
+      "team": "Germany",
+      "attention": 0.018950367346405983
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.018850630149245262
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.018738798797130585
+    }
+  ],
+  "Seychelles": [
+    {
+      "team": "San Marino",
+      "attention": 0.0661027729511261
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.05720037966966629
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.04241899773478508
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.04041791707277298
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.03887472674250603
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.038259949535131454
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.037998706102371216
+    },
+    {
+      "team": "Burundi",
+      "attention": 0.030526429414749146
+    }
+  ],
+  "Shetland": [
+    {
+      "team": "Falkland Islands",
+      "attention": 0.15754929184913635
+    },
+    {
+      "team": "Hitra",
+      "attention": 0.09946119040250778
+    },
+    {
+      "team": "\u00c5land Islands",
+      "attention": 0.09035991132259369
+    },
+    {
+      "team": "Orkney",
+      "attention": 0.08858074992895126
+    },
+    {
+      "team": "Greenland",
+      "attention": 0.08439746499061584
+    },
+    {
+      "team": "Menorca",
+      "attention": 0.08408480882644653
+    },
+    {
+      "team": "Jersey",
+      "attention": 0.08072613179683685
+    },
+    {
+      "team": "Guernsey",
+      "attention": 0.0791436955332756
+    }
+  ],
+  "Sierra Leone": [
+    {
+      "team": "Seychelles",
+      "attention": 0.058124102652072906
+    },
+    {
+      "team": "Djibouti",
+      "attention": 0.05607694387435913
+    },
+    {
+      "team": "Somalia",
+      "attention": 0.051700957119464874
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.044054046273231506
+    },
+    {
+      "team": "Chad",
+      "attention": 0.04313421994447708
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.03799990192055702
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.03279821202158928
+    },
+    {
+      "team": "Congo",
+      "attention": 0.03190886974334717
+    }
+  ],
+  "Singapore": [
+    {
+      "team": "Macau",
+      "attention": 0.05162636190652847
+    },
+    {
+      "team": "Timor-Leste",
+      "attention": 0.04250992089509964
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.037662800401449203
+    },
+    {
+      "team": "Laos",
+      "attention": 0.03748072683811188
+    },
+    {
+      "team": "Guam",
+      "attention": 0.0351710245013237
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.034391749650239944
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.03406764939427376
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.02779143676161766
+    }
+  ],
+  "Sint Maarten": [
+    {
+      "team": "Anguilla",
+      "attention": 0.09337402880191803
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.08496289700269699
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.08481933176517487
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.074199378490448
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.06553787738084793
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.05895305424928665
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.05685879662632942
+    },
+    {
+      "team": "Saint Lucia",
+      "attention": 0.05681997537612915
+    }
+  ],
+  "Slovakia": [
+    {
+      "team": "San Marino",
+      "attention": 0.03850070387125015
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.03123629093170166
+    },
+    {
+      "team": "Thailand",
+      "attention": 0.0245253536850214
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.021844245493412018
+    },
+    {
+      "team": "Germany",
+      "attention": 0.02180200070142746
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.021385494619607925
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.021346155554056168
+    },
+    {
+      "team": "Malta",
+      "attention": 0.021118974313139915
+    }
+  ],
+  "Slovenia": [
+    {
+      "team": "San Marino",
+      "attention": 0.0726306363940239
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.04232324659824371
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.03365789353847504
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.03146936371922493
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.029915058985352516
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.026910897344350815
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.02605469897389412
+    },
+    {
+      "team": "Armenia",
+      "attention": 0.025988467037677765
+    }
+  ],
+  "Solomon Islands": [
+    {
+      "team": "Macau",
+      "attention": 0.10987554490566254
+    },
+    {
+      "team": "American Samoa",
+      "attention": 0.09855158627033234
+    },
+    {
+      "team": "Tonga",
+      "attention": 0.06951577216386795
+    },
+    {
+      "team": "Cook Islands",
+      "attention": 0.06546903401613235
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.061918601393699646
+    },
+    {
+      "team": "Tuvalu",
+      "attention": 0.058484043926000595
+    },
+    {
+      "team": "Samoa",
+      "attention": 0.04952773451805115
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.04632561281323433
+    }
+  ],
+  "Somalia": [
+    {
+      "team": "Djibouti",
+      "attention": 0.12415571510791779
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.0796273723244667
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.06312625855207443
+    },
+    {
+      "team": "Botswana",
+      "attention": 0.061691492795944214
+    },
+    {
+      "team": "Rwanda",
+      "attention": 0.05540384724736214
+    },
+    {
+      "team": "Zimbabwe",
+      "attention": 0.05441237613558769
+    },
+    {
+      "team": "Ethiopia",
+      "attention": 0.05424574017524719
+    },
+    {
+      "team": "Bahrain",
+      "attention": 0.05277109891176224
+    }
+  ],
+  "South Africa": [
+    {
+      "team": "Seychelles",
+      "attention": 0.04483815282583237
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.03357492387294769
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.03189540654420853
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.028434397652745247
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.026985986158251762
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.024764856323599815
+    },
+    {
+      "team": "Congo",
+      "attention": 0.02392401546239853
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.022381935268640518
+    }
+  ],
+  "South Korea": [
+    {
+      "team": "Laos",
+      "attention": 0.021645285189151764
+    },
+    {
+      "team": "Philippines",
+      "attention": 0.019067049026489258
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.018973955884575844
+    },
+    {
+      "team": "Singapore",
+      "attention": 0.018251027911901474
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.01811434142291546
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.01794724352657795
+    },
+    {
+      "team": "Vietnam",
+      "attention": 0.01726926676928997
+    },
+    {
+      "team": "Thailand",
+      "attention": 0.017226943746209145
+    }
+  ],
+  "South Ossetia": [
+    {
+      "team": "Western Armenia",
+      "attention": 0.1365845501422882
+    },
+    {
+      "team": "Sz\u00e9kely Land",
+      "attention": 0.13411176204681396
+    },
+    {
+      "team": "Felvid\u00e9k",
+      "attention": 0.1295471042394638
+    },
+    {
+      "team": "K\u00e1rp\u00e1talja",
+      "attention": 0.11868184804916382
+    },
+    {
+      "team": "Abkhazia",
+      "attention": 0.11772370338439941
+    },
+    {
+      "team": "Northern Cyprus",
+      "attention": 0.11648436635732651
+    },
+    {
+      "team": "Padania",
+      "attention": 0.11620213091373444
+    }
+  ],
+  "South Sudan": [
+    {
+      "team": "Seychelles",
+      "attention": 0.08296208083629608
+    },
+    {
+      "team": "Djibouti",
+      "attention": 0.08146049082279205
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.06419485807418823
+    },
+    {
+      "team": "Congo",
+      "attention": 0.04473472386598587
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.04213298112154007
+    },
+    {
+      "team": "Burundi",
+      "attention": 0.040905676782131195
+    },
+    {
+      "team": "Mauritania",
+      "attention": 0.03673280403017998
+    },
+    {
+      "team": "Sudan",
+      "attention": 0.03439829871058464
+    }
+  ],
+  "Spain": [
+    {
+      "team": "Liechtenstein",
+      "attention": 0.023407645523548126
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.021383104845881462
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.020544087514281273
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.02048773691058159
+    },
+    {
+      "team": "Germany",
+      "attention": 0.02034958451986313
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.020315488800406456
+    },
+    {
+      "team": "Malta",
+      "attention": 0.02022763155400753
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.019906632602214813
+    }
+  ],
+  "Sri Lanka": [
+    {
+      "team": "Macau",
+      "attention": 0.07386898994445801
+    },
+    {
+      "team": "Bhutan",
+      "attention": 0.06384031474590302
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.055693041533231735
+    },
+    {
+      "team": "Laos",
+      "attention": 0.05537380650639534
+    },
+    {
+      "team": "Seychelles",
+      "attention": 0.05307488888502121
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.05109414458274841
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.05063910037279129
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.04233948141336441
+    }
+  ],
+  "Sudan": [
+    {
+      "team": "Djibouti",
+      "attention": 0.058720119297504425
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.04577499255537987
+    },
+    {
+      "team": "Chad",
+      "attention": 0.044742852449417114
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.03910458832979202
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.03313281759619713
+    },
+    {
+      "team": "Congo",
+      "attention": 0.031645745038986206
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.030513860285282135
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.029298994690179825
+    }
+  ],
+  "Suriname": [
+    {
+      "team": "Anguilla",
+      "attention": 0.07035565376281738
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.05338907241821289
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.05265309661626816
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.049659762531518936
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.04739290475845337
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.04523436725139618
+    },
+    {
+      "team": "Aruba",
+      "attention": 0.037496574223041534
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.034234095364809036
+    }
+  ],
+  "Sweden": [
+    {
+      "team": "Liechtenstein",
+      "attention": 0.043177954852581024
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.02583945356309414
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.02185102365911007
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.02176746539771557
+    },
+    {
+      "team": "Malta",
+      "attention": 0.021051766350865364
+    },
+    {
+      "team": "Germany",
+      "attention": 0.020887481048703194
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.020854752510786057
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.020573988556861877
+    }
+  ],
+  "Switzerland": [
+    {
+      "team": "San Marino",
+      "attention": 0.035487767308950424
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.02882087044417858
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.022701812908053398
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.022106211632490158
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.018560748547315598
+    },
+    {
+      "team": "Germany",
+      "attention": 0.018515760079026222
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.018366774544119835
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.018204577267169952
+    }
+  ],
+  "Syria": [
+    {
+      "team": "Guam",
+      "attention": 0.048141591250896454
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.04663275182247162
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.035713378340005875
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.03512714058160782
+    },
+    {
+      "team": "Pakistan",
+      "attention": 0.03375892713665962
+    },
+    {
+      "team": "India",
+      "attention": 0.031433336436748505
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.030342984944581985
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.030183851718902588
+    }
+  ],
+  "Sz\u00e9kely Land": [
+    {
+      "team": "Tuvalu",
+      "attention": 0.1119026243686676
+    },
+    {
+      "team": "Raetia",
+      "attention": 0.09024465829133987
+    },
+    {
+      "team": "United Koreans in Japan",
+      "attention": 0.08619692921638489
+    },
+    {
+      "team": "S\u00e1pmi",
+      "attention": 0.07771550118923187
+    },
+    {
+      "team": "Western Armenia",
+      "attention": 0.07725178450345993
+    },
+    {
+      "team": "South Ossetia",
+      "attention": 0.07427891343832016
+    },
+    {
+      "team": "Felvid\u00e9k",
+      "attention": 0.07361017167568207
+    },
+    {
+      "team": "Ellan Vannin",
+      "attention": 0.0695434957742691
+    }
+  ],
+  "S\u00e1pmi": [
+    {
+      "team": "United Koreans in Japan",
+      "attention": 0.17379266023635864
+    },
+    {
+      "team": "Sz\u00e9kely Land",
+      "attention": 0.15311536192893982
+    },
+    {
+      "team": "Western Armenia",
+      "attention": 0.14722776412963867
+    },
+    {
+      "team": "Panjab",
+      "attention": 0.13452379405498505
+    },
+    {
+      "team": "Abkhazia",
+      "attention": 0.12017720192670822
+    },
+    {
+      "team": "Padania",
+      "attention": 0.11793617904186249
+    }
+  ],
+  "S\u00e3o Tom\u00e9 and Pr\u00edncipe": [
+    {
+      "team": "South Sudan",
+      "attention": 0.07825573533773422
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.07465030997991562
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.06672057509422302
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.05921979993581772
+    },
+    {
+      "team": "Namibia",
+      "attention": 0.05464087054133415
+    },
+    {
+      "team": "Liberia",
+      "attention": 0.04867197200655937
+    },
+    {
+      "team": "Sudan",
+      "attention": 0.047955695539712906
+    },
+    {
+      "team": "Malawi",
+      "attention": 0.04765133932232857
+    }
+  ],
+  "Tahiti": [
+    {
+      "team": "American Samoa",
+      "attention": 0.14009317755699158
+    },
+    {
+      "team": "Northern Mariana Islands",
+      "attention": 0.1227058619260788
+    },
+    {
+      "team": "Cook Islands",
+      "attention": 0.0954711064696312
+    },
+    {
+      "team": "Tuvalu",
+      "attention": 0.08381855487823486
+    },
+    {
+      "team": "Samoa",
+      "attention": 0.0761784166097641
+    },
+    {
+      "team": "Papua New Guinea",
+      "attention": 0.07441705465316772
+    },
+    {
+      "team": "Vanuatu",
+      "attention": 0.07193220406770706
+    },
+    {
+      "team": "New Caledonia",
+      "attention": 0.0699753612279892
+    }
+  ],
+  "Taiwan": [
+    {
+      "team": "Timor-Leste",
+      "attention": 0.0640479102730751
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.056521590799093246
+    },
+    {
+      "team": "Laos",
+      "attention": 0.05603953078389168
+    },
+    {
+      "team": "Guam",
+      "attention": 0.05288046598434448
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.05178173631429672
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.04067966714501381
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.03939647972583771
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.03917141631245613
+    }
+  ],
+  "Tajikistan": [
+    {
+      "team": "Timor-Leste",
+      "attention": 0.0384494923055172
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.03378141671419144
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.03292817622423172
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.031120311468839645
+    },
+    {
+      "team": "Philippines",
+      "attention": 0.030766643583774567
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.029549986124038696
+    },
+    {
+      "team": "Singapore",
+      "attention": 0.029210472479462624
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.028220267966389656
+    }
+  ],
+  "Tamil Eelam": [
+    {
+      "team": "Tibet",
+      "attention": 0.1352156400680542
+    },
+    {
+      "team": "Tuvalu",
+      "attention": 0.13138854503631592
+    },
+    {
+      "team": "Chagos Islands",
+      "attention": 0.12461905181407928
+    },
+    {
+      "team": "Raetia",
+      "attention": 0.12459949404001236
+    },
+    {
+      "team": "Barawa",
+      "attention": 0.12320375442504883
+    },
+    {
+      "team": "Ellan Vannin",
+      "attention": 0.11777809262275696
+    },
+    {
+      "team": "Abkhazia",
+      "attention": 0.11616995185613632
+    }
+  ],
+  "Tanzania": [
+    {
+      "team": "Macau",
+      "attention": 0.07574154436588287
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.04909558966755867
+    },
+    {
+      "team": "Liechtenstein",
+      "attention": 0.04487014189362526
+    },
+    {
+      "team": "Somalia",
+      "attention": 0.04417450353503227
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.03170976787805557
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.030014393851161003
+    },
+    {
+      "team": "Congo",
+      "attention": 0.026451554149389267
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.025324702262878418
+    }
+  ],
+  "Thailand": [
+    {
+      "team": "Timor-Leste",
+      "attention": 0.03711773455142975
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.03358190134167671
+    },
+    {
+      "team": "Laos",
+      "attention": 0.03334621340036392
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.03038865327835083
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.02602197974920273
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.02553093433380127
+    },
+    {
+      "team": "Philippines",
+      "attention": 0.025193674489855766
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.024949342012405396
+    }
+  ],
+  "Tibet": [
+    {
+      "team": "Raetia",
+      "attention": 0.16525636613368988
+    },
+    {
+      "team": "United Koreans in Japan",
+      "attention": 0.15631018579006195
+    },
+    {
+      "team": "K\u00e1rp\u00e1talja",
+      "attention": 0.11897680163383484
+    },
+    {
+      "team": "Abkhazia",
+      "attention": 0.11066773533821106
+    },
+    {
+      "team": "Tamil Eelam",
+      "attention": 0.10648871213197708
+    },
+    {
+      "team": "Northern Cyprus",
+      "attention": 0.10623317956924438
+    }
+  ],
+  "Timor-Leste": [
+    {
+      "team": "Brunei",
+      "attention": 0.0816618874669075
+    },
+    {
+      "team": "Laos",
+      "attention": 0.08125205338001251
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.07624099403619766
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.07512712478637695
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.06200495362281799
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.05848725885152817
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.05710095912218094
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.04810288920998573
+    }
+  ],
+  "Togo": [
+    {
+      "team": "Djibouti",
+      "attention": 0.05659295618534088
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.03725811839103699
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.037106890231370926
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.03459632024168968
+    },
+    {
+      "team": "Congo",
+      "attention": 0.031008105725049973
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.02904571406543255
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.027579214423894882
+    },
+    {
+      "team": "Kenya",
+      "attention": 0.026929091662168503
+    }
+  ],
+  "Tonga": [
+    {
+      "team": "American Samoa",
+      "attention": 0.17377588152885437
+    },
+    {
+      "team": "Cook Islands",
+      "attention": 0.11917253583669662
+    },
+    {
+      "team": "Tuvalu",
+      "attention": 0.10624457895755768
+    },
+    {
+      "team": "Samoa",
+      "attention": 0.0926351472735405
+    },
+    {
+      "team": "Solomon Islands",
+      "attention": 0.08604543656110764
+    },
+    {
+      "team": "Fiji",
+      "attention": 0.08340673893690109
+    },
+    {
+      "team": "Vanuatu",
+      "attention": 0.07455939799547195
+    },
+    {
+      "team": "Papua New Guinea",
+      "attention": 0.0737784206867218
+    }
+  ],
+  "Trinidad and Tobago": [
+    {
+      "team": "Bahamas",
+      "attention": 0.062479279935359955
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.05688139796257019
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.04318210482597351
+    },
+    {
+      "team": "Barbados",
+      "attention": 0.03755814582109451
+    },
+    {
+      "team": "Montserrat",
+      "attention": 0.03174646198749542
+    },
+    {
+      "team": "Saint Lucia",
+      "attention": 0.027523674070835114
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.025415625423192978
+    },
+    {
+      "team": "Puerto Rico",
+      "attention": 0.023546617478132248
+    }
+  ],
+  "Tunisia": [
+    {
+      "team": "Djibouti",
+      "attention": 0.038606755435466766
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.029618514701724052
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.0232667475938797
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.018498482182621956
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.018249930813908577
+    },
+    {
+      "team": "Burundi",
+      "attention": 0.017892207950353622
+    },
+    {
+      "team": "Botswana",
+      "attention": 0.017503052949905396
+    },
+    {
+      "team": "Namibia",
+      "attention": 0.016990400850772858
+    }
+  ],
+  "Turkey": [
+    {
+      "team": "Gibraltar",
+      "attention": 0.02168218605220318
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.0215348731726408
+    },
+    {
+      "team": "Germany",
+      "attention": 0.020935337990522385
+    },
+    {
+      "team": "Faroe Islands",
+      "attention": 0.020899858325719833
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.020655060186982155
+    },
+    {
+      "team": "Austria",
+      "attention": 0.020319189876317978
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.02009110152721405
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.01980321668088436
+    }
+  ],
+  "Turkmenistan": [
+    {
+      "team": "Guam",
+      "attention": 0.05756894871592522
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.04789339005947113
+    },
+    {
+      "team": "Taiwan",
+      "attention": 0.0462123267352581
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.043326109647750854
+    },
+    {
+      "team": "Afghanistan",
+      "attention": 0.042224958539009094
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.04207974672317505
+    },
+    {
+      "team": "Singapore",
+      "attention": 0.0405401848256588
+    },
+    {
+      "team": "India",
+      "attention": 0.038980599492788315
+    }
+  ],
+  "Turks and Caicos Islands": [
+    {
+      "team": "Bahamas",
+      "attention": 0.09686778485774994
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.08949270844459534
+    },
+    {
+      "team": "United States Virgin Islands",
+      "attention": 0.08222681283950806
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.07174564898014069
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.06481502950191498
+    },
+    {
+      "team": "Dominica",
+      "attention": 0.06302566081285477
+    },
+    {
+      "team": "Belize",
+      "attention": 0.051480576395988464
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.04869424179196358
+    }
+  ],
+  "Tuvalu": [
+    {
+      "team": "American Samoa",
+      "attention": 0.13858211040496826
+    },
+    {
+      "team": "Northern Mariana Islands",
+      "attention": 0.11947716772556305
+    },
+    {
+      "team": "Tonga",
+      "attention": 0.09854317456483841
+    },
+    {
+      "team": "Solomon Islands",
+      "attention": 0.06615132093429565
+    },
+    {
+      "team": "United Koreans in Japan",
+      "attention": 0.06404783576726913
+    },
+    {
+      "team": "Fiji",
+      "attention": 0.06393688172101974
+    },
+    {
+      "team": "Sz\u00e9kely Land",
+      "attention": 0.0580715537071228
+    },
+    {
+      "team": "Vanuatu",
+      "attention": 0.05625120550394058
+    }
+  ],
+  "Uganda": [
+    {
+      "team": "Seychelles",
+      "attention": 0.04661138355731964
+    },
+    {
+      "team": "Somalia",
+      "attention": 0.04111911356449127
+    },
+    {
+      "team": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "attention": 0.03490617126226425
+    },
+    {
+      "team": "Chad",
+      "attention": 0.03411857411265373
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.029513832181692123
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.025761108845472336
+    },
+    {
+      "team": "Congo",
+      "attention": 0.024562271311879158
+    },
+    {
+      "team": "Central African Republic",
+      "attention": 0.02349190227687359
+    }
+  ],
+  "Ukraine": [
+    {
+      "team": "Estonia",
+      "attention": 0.022716375067830086
+    },
+    {
+      "team": "Germany",
+      "attention": 0.02244182862341404
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.022286146879196167
+    },
+    {
+      "team": "Bulgaria",
+      "attention": 0.02217256836593151
+    },
+    {
+      "team": "Malta",
+      "attention": 0.02200506255030632
+    },
+    {
+      "team": "Austria",
+      "attention": 0.021789193153381348
+    },
+    {
+      "team": "Lithuania",
+      "attention": 0.02159055508673191
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.02127779647707939
+    }
+  ],
+  "United Arab Emirates": [
+    {
+      "team": "Timor-Leste",
+      "attention": 0.05086008086800575
+    },
+    {
+      "team": "Laos",
+      "attention": 0.04387902468442917
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.031071841716766357
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.02967272698879242
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.02914273366332054
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.027673864737153053
+    },
+    {
+      "team": "India",
+      "attention": 0.0269550159573555
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.02535325288772583
+    }
+  ],
+  "United Koreans in Japan": [
+    {
+      "team": "Tibet",
+      "attention": 0.1668386161327362
+    },
+    {
+      "team": "Tuvalu",
+      "attention": 0.14675386250019073
+    },
+    {
+      "team": "S\u00e1pmi",
+      "attention": 0.10188467055559158
+    },
+    {
+      "team": "Sz\u00e9kely Land",
+      "attention": 0.10166773200035095
+    },
+    {
+      "team": "Western Armenia",
+      "attention": 0.10045718401670456
+    },
+    {
+      "team": "Panjab",
+      "attention": 0.0946713387966156
+    },
+    {
+      "team": "Abkhazia",
+      "attention": 0.0884861946105957
+    },
+    {
+      "team": "Northern Cyprus",
+      "attention": 0.08620843291282654
+    }
+  ],
+  "United States": [
+    {
+      "team": "Guyana",
+      "attention": 0.021964121609926224
+    },
+    {
+      "team": "Saint Vincent and the Grenadines",
+      "attention": 0.020427655428647995
+    },
+    {
+      "team": "Saint Kitts and Nevis",
+      "attention": 0.020239003002643585
+    },
+    {
+      "team": "Grenada",
+      "attention": 0.019704535603523254
+    },
+    {
+      "team": "Cuba",
+      "attention": 0.019498616456985474
+    },
+    {
+      "team": "Puerto Rico",
+      "attention": 0.019175812602043152
+    },
+    {
+      "team": "Germany",
+      "attention": 0.019083688035607338
+    },
+    {
+      "team": "El Salvador",
+      "attention": 0.01830187812447548
+    }
+  ],
+  "United States Virgin Islands": [
+    {
+      "team": "American Samoa",
+      "attention": 0.08030437678098679
+    },
+    {
+      "team": "Bahamas",
+      "attention": 0.07480855286121368
+    },
+    {
+      "team": "Anguilla",
+      "attention": 0.06945238262414932
+    },
+    {
+      "team": "Turks and Caicos Islands",
+      "attention": 0.06423360109329224
+    },
+    {
+      "team": "Antigua and Barbuda",
+      "attention": 0.05710167437791824
+    },
+    {
+      "team": "Cayman Islands",
+      "attention": 0.05614924430847168
+    },
+    {
+      "team": "Bonaire",
+      "attention": 0.05610615015029907
+    },
+    {
+      "team": "British Virgin Islands",
+      "attention": 0.052258431911468506
+    }
+  ],
+  "Uruguay": [
+    {
+      "team": "Cuba",
+      "attention": 0.027557844296097755
+    },
+    {
+      "team": "Austria",
+      "attention": 0.025879424065351486
+    },
+    {
+      "team": "Dominican Republic",
+      "attention": 0.025407370179891586
+    },
+    {
+      "team": "Hungary",
+      "attention": 0.0251222662627697
+    },
+    {
+      "team": "Ivory Coast",
+      "attention": 0.025037463754415512
+    },
+    {
+      "team": "Italy",
+      "attention": 0.024762772023677826
+    },
+    {
+      "team": "Jamaica",
+      "attention": 0.02467777393758297
+    },
+    {
+      "team": "Japan",
+      "attention": 0.02453816868364811
+    }
+  ],
+  "Uzbekistan": [
+    {
+      "team": "Maldives",
+      "attention": 0.03994937241077423
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.030886774882674217
+    },
+    {
+      "team": "India",
+      "attention": 0.026618655771017075
+    },
+    {
+      "team": "South Sudan",
+      "attention": 0.0256972499191761
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.023994268849492073
+    },
+    {
+      "team": "Philippines",
+      "attention": 0.023957932367920876
+    },
+    {
+      "team": "Singapore",
+      "attention": 0.022803490981459618
+    },
+    {
+      "team": "Vietnam",
+      "attention": 0.021686377003788948
+    }
+  ],
+  "Vanuatu": [
+    {
+      "team": "Brunei",
+      "attention": 0.12303205579519272
+    },
+    {
+      "team": "Tonga",
+      "attention": 0.1023583710193634
+    },
+    {
+      "team": "Tuvalu",
+      "attention": 0.08340927213430405
+    },
+    {
+      "team": "Samoa",
+      "attention": 0.07166474312543869
+    },
+    {
+      "team": "Indonesia",
+      "attention": 0.06964291632175446
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.06588131934404373
+    },
+    {
+      "team": "Solomon Islands",
+      "attention": 0.06458210200071335
+    },
+    {
+      "team": "Papua New Guinea",
+      "attention": 0.06380046904087067
+    }
+  ],
+  "Venezuela": [
+    {
+      "team": "Malta",
+      "attention": 0.03607254475355148
+    },
+    {
+      "team": "Syria",
+      "attention": 0.03408936411142349
+    },
+    {
+      "team": "Italy",
+      "attention": 0.03380702808499336
+    },
+    {
+      "team": "Jamaica",
+      "attention": 0.03353392332792282
+    },
+    {
+      "team": "Japan",
+      "attention": 0.033519648015499115
+    },
+    {
+      "team": "South Korea",
+      "attention": 0.03289976343512535
+    },
+    {
+      "team": "Chile",
+      "attention": 0.03283149003982544
+    },
+    {
+      "team": "Trinidad and Tobago",
+      "attention": 0.03276514261960983
+    }
+  ],
+  "Vietnam": [
+    {
+      "team": "Laos",
+      "attention": 0.04050654172897339
+    },
+    {
+      "team": "Malaysia",
+      "attention": 0.03903571516275406
+    },
+    {
+      "team": "Philippines",
+      "attention": 0.038836076855659485
+    },
+    {
+      "team": "Singapore",
+      "attention": 0.037114858627319336
+    },
+    {
+      "team": "Myanmar",
+      "attention": 0.036209650337696075
+    },
+    {
+      "team": "Cambodia",
+      "attention": 0.03594363108277321
+    },
+    {
+      "team": "Thailand",
+      "attention": 0.03536258637905121
+    },
+    {
+      "team": "Bangladesh",
+      "attention": 0.03532709181308746
+    }
+  ],
+  "Wales": [
+    {
+      "team": "Liechtenstein",
+      "attention": 0.04205033928155899
+    },
+    {
+      "team": "Andorra",
+      "attention": 0.03278615325689316
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.03163241595029831
+    },
+    {
+      "team": "Moldova",
+      "attention": 0.025120414793491364
+    },
+    {
+      "team": "Latvia",
+      "attention": 0.02364886738359928
+    },
+    {
+      "team": "Estonia",
+      "attention": 0.020737875252962112
+    },
+    {
+      "team": "Azerbaijan",
+      "attention": 0.020482948049902916
+    },
+    {
+      "team": "Cyprus",
+      "attention": 0.02008477784693241
+    }
+  ],
+  "Western Armenia": [
+    {
+      "team": "Chagos Islands",
+      "attention": 0.1304929107427597
+    },
+    {
+      "team": "Barawa",
+      "attention": 0.11577148735523224
+    },
+    {
+      "team": "United Koreans in Japan",
+      "attention": 0.10758237540721893
+    },
+    {
+      "team": "S\u00e1pmi",
+      "attention": 0.09805072844028473
+    },
+    {
+      "team": "Sz\u00e9kely Land",
+      "attention": 0.09636484831571579
+    },
+    {
+      "team": "South Ossetia",
+      "attention": 0.09431087970733643
+    },
+    {
+      "team": "Panjab",
+      "attention": 0.09151285886764526
+    },
+    {
+      "team": "Abkhazia",
+      "attention": 0.08506033569574356
+    }
+  ],
+  "Western Isles": [
+    {
+      "team": "Falkland Islands",
+      "attention": 0.11939577758312225
+    },
+    {
+      "team": "Fr\u00f8ya",
+      "attention": 0.11316200345754623
+    },
+    {
+      "team": "Alderney",
+      "attention": 0.10399413108825684
+    },
+    {
+      "team": "Hitra",
+      "attention": 0.07773721218109131
+    },
+    {
+      "team": "\u00c5land Islands",
+      "attention": 0.07131105661392212
+    },
+    {
+      "team": "Orkney",
+      "attention": 0.06922181695699692
+    },
+    {
+      "team": "Greenland",
+      "attention": 0.0663585290312767
+    },
+    {
+      "team": "Menorca",
+      "attention": 0.06561505049467087
+    }
+  ],
+  "Yemen": [
+    {
+      "team": "Bhutan",
+      "attention": 0.0690368115901947
+    },
+    {
+      "team": "Brunei",
+      "attention": 0.058596398681402206
+    },
+    {
+      "team": "Maldives",
+      "attention": 0.05304662138223648
+    },
+    {
+      "team": "Mongolia",
+      "attention": 0.05300706997513771
+    },
+    {
+      "team": "Sri Lanka",
+      "attention": 0.04357204586267471
+    },
+    {
+      "team": "Nepal",
+      "attention": 0.04063470661640167
+    },
+    {
+      "team": "Pakistan",
+      "attention": 0.04056764394044876
+    },
+    {
+      "team": "Philippines",
+      "attention": 0.03772728890180588
+    }
+  ],
+  "Ynys M\u00f4n": [
+    {
+      "team": "Gibraltar",
+      "attention": 0.10520260781049728
+    },
+    {
+      "team": "Falkland Islands",
+      "attention": 0.09577791392803192
+    },
+    {
+      "team": "Jersey",
+      "attention": 0.09347505867481232
+    },
+    {
+      "team": "Guernsey",
+      "attention": 0.09074655175209045
+    },
+    {
+      "team": "Hitra",
+      "attention": 0.08951173722743988
+    },
+    {
+      "team": "Western Isles",
+      "attention": 0.08802048861980438
+    },
+    {
+      "team": "Orkney",
+      "attention": 0.08783499151468277
+    },
+    {
+      "team": "\u00c5land Islands",
+      "attention": 0.08737112581729889
+    }
+  ],
+  "Zambia": [
+    {
+      "team": "Seychelles",
+      "attention": 0.057455580681562424
+    },
+    {
+      "team": "Chad",
+      "attention": 0.042248696088790894
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.033819254487752914
+    },
+    {
+      "team": "Guinea-Bissau",
+      "attention": 0.03084704279899597
+    },
+    {
+      "team": "Congo",
+      "attention": 0.02951110526919365
+    },
+    {
+      "team": "Equatorial Guinea",
+      "attention": 0.027115028351545334
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.026324424892663956
+    },
+    {
+      "team": "Botswana",
+      "attention": 0.02549860253930092
+    }
+  ],
+  "Zanzibar": [
+    {
+      "team": "Kenya",
+      "attention": 0.13446006178855896
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.1299164593219757
+    },
+    {
+      "team": "Uganda",
+      "attention": 0.12842431664466858
+    },
+    {
+      "team": "Rwanda",
+      "attention": 0.125900000333786
+    },
+    {
+      "team": "Libya",
+      "attention": 0.11977438628673553
+    },
+    {
+      "team": "Burkina Faso",
+      "attention": 0.11865852028131485
+    },
+    {
+      "team": "Burundi",
+      "attention": 0.1177254170179367
+    }
+  ],
+  "Zimbabwe": [
+    {
+      "team": "Seychelles",
+      "attention": 0.05833239108324051
+    },
+    {
+      "team": "Somalia",
+      "attention": 0.051599353551864624
+    },
+    {
+      "team": "India",
+      "attention": 0.038163188844919205
+    },
+    {
+      "team": "Mauritius",
+      "attention": 0.036746229976415634
+    },
+    {
+      "team": "Eswatini",
+      "attention": 0.034621916711330414
+    },
+    {
+      "team": "Congo",
+      "attention": 0.030437912791967392
+    },
+    {
+      "team": "Tanzania",
+      "attention": 0.02823295257985592
+    },
+    {
+      "team": "Botswana",
+      "attention": 0.026626888662576675
+    }
+  ],
+  "\u00c5land Islands": [
+    {
+      "team": "Falkland Islands",
+      "attention": 0.1845390945672989
+    },
+    {
+      "team": "Gibraltar",
+      "attention": 0.14739492535591125
+    },
+    {
+      "team": "Western Isles",
+      "attention": 0.10997682809829712
+    },
+    {
+      "team": "Shetland",
+      "attention": 0.10033863037824631
+    },
+    {
+      "team": "Greenland",
+      "attention": 0.09655807912349701
+    },
+    {
+      "team": "Menorca",
+      "attention": 0.09411565214395523
+    },
+    {
+      "team": "Guernsey",
+      "attention": 0.07936066389083862
+    },
+    {
+      "team": "Ynys M\u00f4n",
+      "attention": 0.07924036681652069
+    }
+  ]
+}
