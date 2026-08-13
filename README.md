@@ -1,13 +1,5 @@
 # WC26 Intelligence — World Cup Prediction Platform
 
-A hobby project: an end-to-end machine learning platform that predicts international
-football matches and simulates the 2026 FIFA World Cup, built around three complementary
-modeling families — gradient boosting, Bayesian inference, and graph neural networks —
-combined by a stacking meta-learner and propagated through a vectorized Monte Carlo
-tournament engine.
-
-![CI](https://github.com/Yuvraajb/wc26-intelligence/actions/workflows/ci.yml/badge.svg)
-
 > **It called it.** Trained only on matches through 2026-06-10, before the tournament
 > kicked off, the simulation's single most likely final — out of every possible pairing
 > across 20,000 Monte Carlo draws — was **Spain vs. Argentina (9.6% of draws)**, with
@@ -15,6 +7,7 @@ tournament engine.
 > and exactly who won it. See [Headline results](#headline-results) for the full
 > probability breakdown — the model never claimed certainty, just correctly rated it the
 > best bet in a 48-team field.
+![CI](https://github.com/Yuvraajb/wc26-intelligence/actions/workflows/ci.yml/badge.svg)
 
 ## Headline results
 
